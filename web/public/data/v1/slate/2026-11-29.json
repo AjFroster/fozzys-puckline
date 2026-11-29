@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-28T18:44:04Z",
+ "generated_at": "2026-11-29T19:04:44Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-11-29",
  "games": [
   {
    "game_id": 2026020428,
    "start_utc": "2026-11-29T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "United Center",
    "home": {
     "abbrev": "CHI",
@@ -30,17 +30,17 @@
     "away_decimal_fair": 1.48,
     "exp_goals_home": 2.584,
     "exp_goals_away": 3.303,
-    "exp_total": 6.101,
+    "exp_total": 6.102,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5427,
+    "fair_line_p_over": 0.5428,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5427
+      "p_over": 0.5428
      },
      {
       "line": 6.5,
-      "p_over": 0.4404
+      "p_over": 0.4405
      }
     ]
    },

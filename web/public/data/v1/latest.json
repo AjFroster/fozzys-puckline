@@ -1,550 +1,88 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-28T18:44:04Z",
+ "generated_at": "2026-11-29T19:04:44Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "games": [
   {
-   "game_id": 2026020415,
-   "start_utc": "2026-11-28T21:00:00Z",
-   "state": "FUT",
-   "venue": "T-Mobile Arena",
+   "game_id": 2026020428,
+   "start_utc": "2026-11-29T19:00:00Z",
+   "state": "PRE",
+   "venue": "United Center",
    "home": {
-    "abbrev": "VGK",
-    "elo": 1524.5,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "MTL",
-    "elo": 1525.6,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "prediction": {
-    "home_win_prob": 0.4984,
-    "away_win_prob": 0.5016,
-    "home_ml_fair": 101,
-    "away_ml_fair": -101,
-    "home_decimal_fair": 2.006,
-    "away_decimal_fair": 1.994,
-    "exp_goals_home": 3.123,
-    "exp_goals_away": 2.732,
-    "exp_total": 6.076,
-    "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5372,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.5372
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4369
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020416,
-   "start_utc": "2026-11-28T23:00:00Z",
-   "state": "FUT",
-   "venue": "Amerant Bank Arena",
-   "home": {
-    "abbrev": "FLA",
-    "elo": 1518.0,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "TBL",
-    "elo": 1539.0,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.5059,
-    "away_win_prob": 0.4941,
-    "home_ml_fair": -102,
-    "away_ml_fair": 102,
-    "home_decimal_fair": 1.977,
-    "away_decimal_fair": 2.024,
-    "exp_goals_home": 3.167,
-    "exp_goals_away": 2.976,
-    "exp_total": 6.36,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4871,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.5868
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4871
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020417,
-   "start_utc": "2026-11-29T00:00:00Z",
-   "state": "FUT",
-   "venue": "Little Caesars Arena",
-   "home": {
-    "abbrev": "DET",
-    "elo": 1472.5,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "NSH",
-    "elo": 1490.4,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.5101,
-    "away_win_prob": 0.4899,
-    "home_ml_fair": -104,
-    "away_ml_fair": 104,
-    "home_decimal_fair": 1.96,
-    "away_decimal_fair": 2.041,
-    "exp_goals_home": 2.953,
-    "exp_goals_away": 2.779,
-    "exp_total": 5.957,
-    "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5154,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.5154
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4162
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020418,
-   "start_utc": "2026-11-29T00:00:00Z",
-   "state": "FUT",
-   "venue": "Prudential Center",
-   "home": {
-    "abbrev": "NJD",
-    "elo": 1511.9,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "WPG",
-    "elo": 1489.2,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.5682,
-    "away_win_prob": 0.4318,
-    "home_ml_fair": -132,
-    "away_ml_fair": 132,
-    "home_decimal_fair": 1.76,
-    "away_decimal_fair": 2.316,
-    "exp_goals_home": 3.326,
-    "exp_goals_away": 2.831,
-    "exp_total": 6.37,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4883,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.589
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4883
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020419,
-   "start_utc": "2026-11-29T00:00:00Z",
-   "state": "FUT",
-   "venue": "Madison Square Garden",
-   "home": {
-    "abbrev": "NYR",
-    "elo": 1483.5,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "CGY",
-    "elo": 1440.4,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.5968,
-    "away_win_prob": 0.4032,
-    "home_ml_fair": -148,
-    "away_ml_fair": 148,
-    "home_decimal_fair": 1.676,
-    "away_decimal_fair": 2.48,
-    "exp_goals_home": 3.172,
-    "exp_goals_away": 2.607,
-    "exp_total": 5.999,
-    "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5238,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.5238
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4228
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020420,
-   "start_utc": "2026-11-29T00:00:00Z",
-   "state": "FUT",
-   "venue": "PPG Paints Arena",
-   "home": {
-    "abbrev": "PIT",
-    "elo": 1467.8,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "TOR",
-    "elo": 1458.8,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.5487,
-    "away_win_prob": 0.4513,
-    "home_ml_fair": -122,
-    "away_ml_fair": 122,
-    "home_decimal_fair": 1.823,
-    "away_decimal_fair": 2.216,
-    "exp_goals_home": 3.355,
-    "exp_goals_away": 3.087,
-    "exp_total": 6.652,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5368,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.6351
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.5368
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020421,
-   "start_utc": "2026-11-29T00:00:00Z",
-   "state": "FUT",
-   "venue": "Lenovo Center",
-   "home": {
-    "abbrev": "CAR",
-    "elo": 1613.8,
-    "rest_days": 3,
+    "abbrev": "CHI",
+    "elo": 1412.9,
+    "rest_days": 2,
     "b2b": false
    },
    "away": {
-    "abbrev": "OTT",
-    "elo": 1526.8,
-    "rest_days": 1,
-    "b2b": true
+    "abbrev": "MIN",
+    "elo": 1565.4,
+    "rest_days": 2,
+    "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6875,
-    "away_win_prob": 0.3125,
-    "home_ml_fair": -220,
-    "away_ml_fair": 220,
-    "home_decimal_fair": 1.454,
-    "away_decimal_fair": 3.2,
-    "exp_goals_home": 3.492,
-    "exp_goals_away": 2.6,
-    "exp_total": 6.299,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4746,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.5781
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4746
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020422,
-   "start_utc": "2026-11-29T00:00:00Z",
-   "state": "FUT",
-   "venue": "Enterprise Center",
-   "home": {
-    "abbrev": "STL",
-    "elo": 1510.1,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "WSH",
-    "elo": 1503.0,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.546,
-    "away_win_prob": 0.454,
-    "home_ml_fair": -120,
-    "away_ml_fair": 120,
-    "home_decimal_fair": 1.832,
-    "away_decimal_fair": 2.202,
-    "exp_goals_home": 3.44,
-    "exp_goals_away": 2.993,
-    "exp_total": 6.64,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5346,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.6335
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.5346
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020423,
-   "start_utc": "2026-11-29T00:30:00Z",
-   "state": "FUT",
-   "venue": "Xfinity Mobile Arena",
-   "home": {
-    "abbrev": "PHI",
-    "elo": 1465.3,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "NYI",
-    "elo": 1465.9,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.535,
-    "away_win_prob": 0.465,
-    "home_ml_fair": -115,
-    "away_ml_fair": 115,
-    "home_decimal_fair": 1.869,
-    "away_decimal_fair": 2.151,
-    "exp_goals_home": 2.896,
-    "exp_goals_away": 2.79,
-    "exp_total": 5.913,
+    "home_win_prob": 0.3243,
+    "away_win_prob": 0.6757,
+    "home_ml_fair": 208,
+    "away_ml_fair": -208,
+    "home_decimal_fair": 3.084,
+    "away_decimal_fair": 1.48,
+    "exp_goals_home": 2.584,
+    "exp_goals_away": 3.303,
+    "exp_total": 6.102,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5073,
+    "fair_line_p_over": 0.5428,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5073
+      "p_over": 0.5428
      },
      {
       "line": 6.5,
-      "p_over": 0.4085
+      "p_over": 0.4405
      }
     ]
    },
    "result": null
   },
   {
-   "game_id": 2026020424,
-   "start_utc": "2026-11-29T01:00:00Z",
+   "game_id": 2026020429,
+   "start_utc": "2026-11-29T22:00:00Z",
    "state": "FUT",
-   "venue": "American Airlines Center",
+   "venue": "TD Garden",
    "home": {
-    "abbrev": "DAL",
-    "elo": 1527.3,
-    "rest_days": 1,
-    "b2b": true
+    "abbrev": "BOS",
+    "elo": 1512.2,
+    "rest_days": 2,
+    "b2b": false
    },
    "away": {
-    "abbrev": "UTA",
-    "elo": 1503.9,
-    "rest_days": 1,
-    "b2b": true
+    "abbrev": "VAN",
+    "elo": 1356.2,
+    "rest_days": 2,
+    "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5691,
-    "away_win_prob": 0.4309,
-    "home_ml_fair": -132,
-    "away_ml_fair": 132,
-    "home_decimal_fair": 1.757,
-    "away_decimal_fair": 2.321,
-    "exp_goals_home": 3.056,
-    "exp_goals_away": 2.756,
-    "exp_total": 6.034,
-    "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5296,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.5296
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.4298
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020425,
-   "start_utc": "2026-11-29T02:00:00Z",
-   "state": "FUT",
-   "venue": "Ball Arena",
-   "home": {
-    "abbrev": "COL",
-    "elo": 1576.2,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "SJS",
-    "elo": 1422.7,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.7365,
-    "away_win_prob": 0.2635,
-    "home_ml_fair": -280,
-    "away_ml_fair": 280,
-    "home_decimal_fair": 1.358,
-    "away_decimal_fair": 3.795,
-    "exp_goals_home": 3.764,
-    "exp_goals_away": 2.508,
-    "exp_total": 6.467,
+    "home_win_prob": 0.7392,
+    "away_win_prob": 0.2608,
+    "home_ml_fair": -283,
+    "away_ml_fair": 283,
+    "home_decimal_fair": 1.353,
+    "away_decimal_fair": 3.835,
+    "exp_goals_home": 3.812,
+    "exp_goals_away": 2.512,
+    "exp_total": 6.515,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5019,
+    "fair_line_p_over": 0.5101,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6081
+      "p_over": 0.6163
      },
      {
       "line": 6.5,
-      "p_over": 0.5019
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020426,
-   "start_utc": "2026-11-29T02:00:00Z",
-   "state": "FUT",
-   "venue": "Crypto.com Arena",
-   "home": {
-    "abbrev": "LAK",
-    "elo": 1463.5,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "ANA",
-    "elo": 1447.5,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.5587,
-    "away_win_prob": 0.4413,
-    "home_ml_fair": -127,
-    "away_ml_fair": 127,
-    "home_decimal_fair": 1.79,
-    "away_decimal_fair": 2.266,
-    "exp_goals_home": 3.33,
-    "exp_goals_away": 3.063,
-    "exp_total": 6.604,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5287,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.6273
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.5287
-     }
-    ]
-   },
-   "result": null
-  },
-  {
-   "game_id": 2026020427,
-   "start_utc": "2026-11-29T03:00:00Z",
-   "state": "FUT",
-   "venue": "Climate Pledge Arena",
-   "home": {
-    "abbrev": "SEA",
-    "elo": 1453.6,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "away": {
-    "abbrev": "EDM",
-    "elo": 1532.2,
-    "rest_days": 1,
-    "b2b": true
-   },
-   "prediction": {
-    "home_win_prob": 0.4235,
-    "away_win_prob": 0.5765,
-    "home_ml_fair": 136,
-    "away_ml_fair": -136,
-    "home_decimal_fair": 2.361,
-    "away_decimal_fair": 1.735,
-    "exp_goals_home": 3.018,
-    "exp_goals_away": 3.279,
-    "exp_total": 6.51,
-    "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5129,
-    "totals": [
-     {
-      "line": 5.5,
-      "p_over": 0.6122
-     },
-     {
-      "line": 6.5,
-      "p_over": 0.5129
+      "p_over": 0.5101
      }
     ]
    },

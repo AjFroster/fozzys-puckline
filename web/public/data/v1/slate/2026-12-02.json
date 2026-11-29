@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-28T18:44:04Z",
+ "generated_at": "2026-11-29T19:04:44Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-02",
  "games": [
@@ -11,36 +11,36 @@
    "venue": "Centre Bell",
    "home": {
     "abbrev": "MTL",
-    "elo": 1525.6,
-    "rest_days": 7,
+    "elo": 1519.2,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
     "abbrev": "TBL",
-    "elo": 1539.0,
-    "rest_days": 5,
+    "elo": 1541.8,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5168,
-    "away_win_prob": 0.4832,
-    "home_ml_fair": -107,
-    "away_ml_fair": 107,
-    "home_decimal_fair": 1.935,
-    "away_decimal_fair": 2.07,
-    "exp_goals_home": 2.982,
-    "exp_goals_away": 2.887,
-    "exp_total": 6.092,
+    "home_win_prob": 0.5036,
+    "away_win_prob": 0.4964,
+    "home_ml_fair": -101,
+    "away_ml_fair": 101,
+    "home_decimal_fair": 1.986,
+    "away_decimal_fair": 2.014,
+    "exp_goals_home": 2.939,
+    "exp_goals_away": 2.918,
+    "exp_total": 6.08,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5399,
+    "fair_line_p_over": 0.5376,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5399
+      "p_over": 0.5376
      },
      {
       "line": 6.5,
-      "p_over": 0.4403
+      "p_over": 0.4381
      }
     ]
    },
@@ -53,36 +53,36 @@
    "venue": "Enterprise Center",
    "home": {
     "abbrev": "STL",
-    "elo": 1510.1,
-    "rest_days": 5,
+    "elo": 1503.9,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
     "abbrev": "PIT",
-    "elo": 1467.8,
-    "rest_days": 5,
+    "elo": 1468.3,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5957,
-    "away_win_prob": 0.4043,
-    "home_ml_fair": -147,
-    "away_ml_fair": 147,
-    "home_decimal_fair": 1.679,
-    "away_decimal_fair": 2.473,
-    "exp_goals_home": 3.436,
-    "exp_goals_away": 2.837,
-    "exp_total": 6.482,
+    "home_win_prob": 0.5863,
+    "away_win_prob": 0.4137,
+    "home_ml_fair": -142,
+    "away_ml_fair": 142,
+    "home_decimal_fair": 1.706,
+    "away_decimal_fair": 2.417,
+    "exp_goals_home": 3.377,
+    "exp_goals_away": 2.838,
+    "exp_total": 6.427,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5074,
+    "fair_line_p_over": 0.4981,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6081
+      "p_over": 0.5988
      },
      {
       "line": 6.5,
-      "p_over": 0.5074
+      "p_over": 0.4981
      }
     ]
    },
@@ -95,36 +95,36 @@
    "venue": "Delta Center",
    "home": {
     "abbrev": "UTA",
-    "elo": 1503.9,
-    "rest_days": 5,
+    "elo": 1499.2,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
     "abbrev": "WPG",
-    "elo": 1489.2,
-    "rest_days": 5,
+    "elo": 1486.9,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5568,
-    "away_win_prob": 0.4432,
-    "home_ml_fair": -126,
-    "away_ml_fair": 126,
-    "home_decimal_fair": 1.796,
-    "away_decimal_fair": 2.257,
-    "exp_goals_home": 3.316,
-    "exp_goals_away": 2.922,
-    "exp_total": 6.452,
+    "home_win_prob": 0.5535,
+    "away_win_prob": 0.4465,
+    "home_ml_fair": -124,
+    "away_ml_fair": 124,
+    "home_decimal_fair": 1.807,
+    "away_decimal_fair": 2.24,
+    "exp_goals_home": 3.311,
+    "exp_goals_away": 2.948,
+    "exp_total": 6.471,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5026,
+    "fair_line_p_over": 0.5061,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6026
+      "p_over": 0.6058
      },
      {
       "line": 6.5,
-      "p_over": 0.5026
+      "p_over": 0.5061
      }
     ]
    },
