@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-29T19:04:44Z",
+ "generated_at": "2026-11-30T23:58:00Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-02",
  "games": [
@@ -114,17 +114,17 @@
     "away_decimal_fair": 2.24,
     "exp_goals_home": 3.311,
     "exp_goals_away": 2.948,
-    "exp_total": 6.471,
+    "exp_total": 6.472,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5061,
+    "fair_line_p_over": 0.5063,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6058
+      "p_over": 0.606
      },
      {
       "line": 6.5,
-      "p_over": 0.5061
+      "p_over": 0.5063
      }
     ]
    },

@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-29T19:04:44Z",
+ "generated_at": "2026-11-30T23:58:00Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-04",
  "games": [
@@ -59,30 +59,30 @@
    },
    "away": {
     "abbrev": "CHI",
-    "elo": 1412.9,
-    "rest_days": 7,
+    "elo": 1416.9,
+    "rest_days": 5,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.661,
-    "away_win_prob": 0.339,
-    "home_ml_fair": -195,
-    "away_ml_fair": 195,
-    "home_decimal_fair": 1.513,
-    "away_decimal_fair": 2.95,
-    "exp_goals_home": 3.412,
-    "exp_goals_away": 2.596,
-    "exp_total": 6.218,
+    "home_win_prob": 0.6559,
+    "away_win_prob": 0.3441,
+    "home_ml_fair": -191,
+    "away_ml_fair": 191,
+    "home_decimal_fair": 1.525,
+    "away_decimal_fair": 2.906,
+    "exp_goals_home": 3.389,
+    "exp_goals_away": 2.603,
+    "exp_total": 6.203,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4607,
+    "fair_line_p_over": 0.4582,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5638
+      "p_over": 0.5611
      },
      {
       "line": 6.5,
-      "p_over": 0.4607
+      "p_over": 0.4582
      }
     ]
    },
@@ -95,8 +95,8 @@
    "venue": "Rogers Arena",
    "home": {
     "abbrev": "VAN",
-    "elo": 1356.2,
-    "rest_days": 7,
+    "elo": 1356.7,
+    "rest_days": 5,
     "b2b": false
    },
    "away": {
@@ -106,25 +106,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.3159,
-    "away_win_prob": 0.6841,
-    "home_ml_fair": 217,
-    "away_ml_fair": -217,
-    "home_decimal_fair": 3.166,
-    "away_decimal_fair": 1.462,
-    "exp_goals_home": 2.899,
-    "exp_goals_away": 3.564,
-    "exp_total": 6.667,
+    "home_win_prob": 0.3164,
+    "away_win_prob": 0.6836,
+    "home_ml_fair": 216,
+    "away_ml_fair": -216,
+    "home_decimal_fair": 3.16,
+    "away_decimal_fair": 1.463,
+    "exp_goals_home": 2.906,
+    "exp_goals_away": 3.549,
+    "exp_total": 6.659,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5386,
+    "fair_line_p_over": 0.5373,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6383
+      "p_over": 0.6369
      },
      {
       "line": 6.5,
-      "p_over": 0.5386
+      "p_over": 0.5373
      }
     ]
    },

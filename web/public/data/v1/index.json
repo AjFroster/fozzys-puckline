@@ -1,13 +1,9 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-29T19:04:44Z",
+ "generated_at": "2026-11-30T23:58:00Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
- "latest_date": "2026-11-29",
+ "latest_date": "2026-11-30",
  "dates": [
-  {
-   "date": "2026-10-29",
-   "games": 11
-  },
   {
    "date": "2026-10-30",
    "games": 3
@@ -151,6 +147,10 @@
   {
    "date": "2026-12-06",
    "games": 6
+  },
+  {
+   "date": "2026-12-07",
+   "games": 4
   }
  ]
 }
