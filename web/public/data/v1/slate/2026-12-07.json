@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-11-30T23:58:00Z",
+ "generated_at": "2026-12-02T08:36:45Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-07",
  "games": [
@@ -11,36 +11,36 @@
    "venue": "UBS Arena",
    "home": {
     "abbrev": "NYI",
-    "elo": 1468.9,
-    "rest_days": 9,
+    "elo": 1463.8,
+    "rest_days": 6,
     "b2b": false
    },
    "away": {
     "abbrev": "COL",
-    "elo": 1578.9,
-    "rest_days": 9,
+    "elo": 1583.7,
+    "rest_days": 6,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.3801,
-    "away_win_prob": 0.6199,
-    "home_ml_fair": 163,
-    "away_ml_fair": -163,
-    "home_decimal_fair": 2.631,
-    "away_decimal_fair": 1.613,
-    "exp_goals_home": 2.743,
-    "exp_goals_away": 3.115,
-    "exp_total": 6.079,
-    "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5378,
+    "home_win_prob": 0.3667,
+    "away_win_prob": 0.6333,
+    "home_ml_fair": 173,
+    "away_ml_fair": -173,
+    "home_decimal_fair": 2.727,
+    "away_decimal_fair": 1.579,
+    "exp_goals_home": 2.753,
+    "exp_goals_away": 3.203,
+    "exp_total": 6.173,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4539,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5378
+      "p_over": 0.5547
      },
      {
       "line": 6.5,
-      "p_over": 0.4375
+      "p_over": 0.4539
      }
     ]
    },
@@ -101,30 +101,30 @@
    },
    "away": {
     "abbrev": "NJD",
-    "elo": 1514.3,
-    "rest_days": 9,
+    "elo": 1517.8,
+    "rest_days": 6,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4948,
-    "away_win_prob": 0.5052,
-    "home_ml_fair": 102,
-    "away_ml_fair": -102,
-    "home_decimal_fair": 2.021,
-    "away_decimal_fair": 1.979,
-    "exp_goals_home": 3.015,
-    "exp_goals_away": 2.887,
-    "exp_total": 6.124,
+    "home_win_prob": 0.4897,
+    "away_win_prob": 0.5103,
+    "home_ml_fair": 104,
+    "away_ml_fair": -104,
+    "home_decimal_fair": 2.042,
+    "away_decimal_fair": 1.96,
+    "exp_goals_home": 3.0,
+    "exp_goals_away": 2.912,
+    "exp_total": 6.133,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5455,
+    "fair_line_p_over": 0.5472,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5455
+      "p_over": 0.5472
      },
      {
       "line": 6.5,
-      "p_over": 0.4457
+      "p_over": 0.4475
      }
     ]
    },
@@ -137,36 +137,36 @@
    "venue": "Rogers Arena",
    "home": {
     "abbrev": "VAN",
-    "elo": 1356.7,
-    "rest_days": 8,
+    "elo": 1354.0,
+    "rest_days": 6,
     "b2b": false
    },
    "away": {
     "abbrev": "WSH",
-    "elo": 1509.2,
-    "rest_days": 9,
+    "elo": 1511.9,
+    "rest_days": 6,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.3243,
-    "away_win_prob": 0.6757,
-    "home_ml_fair": 208,
-    "away_ml_fair": -208,
-    "home_decimal_fair": 3.084,
-    "away_decimal_fair": 1.48,
-    "exp_goals_home": 3.041,
-    "exp_goals_away": 3.65,
-    "exp_total": 6.892,
+    "home_win_prob": 0.3175,
+    "away_win_prob": 0.6825,
+    "home_ml_fair": 215,
+    "away_ml_fair": -215,
+    "home_decimal_fair": 3.149,
+    "away_decimal_fair": 1.465,
+    "exp_goals_home": 2.948,
+    "exp_goals_away": 3.629,
+    "exp_total": 6.779,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5757,
+    "fair_line_p_over": 0.5571,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6728
+      "p_over": 0.6558
      },
      {
       "line": 6.5,
-      "p_over": 0.5757
+      "p_over": 0.5571
      }
     ]
    },
