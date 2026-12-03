@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-02T08:36:45Z",
+ "generated_at": "2026-12-03T13:12:02Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -11,7 +11,7 @@
    "elo": 1615.4,
    "rank": 1,
    "percentile": 1.0,
-   "elo_7d_change": 5.5,
+   "elo_7d_change": 1.6,
    "win_prob_vs_average": 0.6699
   },
   {
@@ -21,7 +21,7 @@
    "elo": 1583.7,
    "rank": 2,
    "percentile": 0.9677,
-   "elo_7d_change": 14.6,
+   "elo_7d_change": 8.4,
    "win_prob_vs_average": 0.6283
   },
   {
@@ -31,18 +31,18 @@
    "elo": 1561.6,
    "rank": 3,
    "percentile": 0.9355,
-   "elo_7d_change": -8.5,
+   "elo_7d_change": -4.8,
    "win_prob_vs_average": 0.5981
   },
   {
    "team_id": 14,
    "abbrev": "TBL",
    "name": "Tampa Bay Lightning",
-   "elo": 1541.8,
+   "elo": 1544.6,
    "rank": 4,
    "percentile": 0.9032,
-   "elo_7d_change": -8.7,
-   "win_prob_vs_average": 0.5704
+   "elo_7d_change": -2.0,
+   "win_prob_vs_average": 0.5744
   },
   {
    "team_id": 25,
@@ -51,7 +51,7 @@
    "elo": 1535.6,
    "rank": 5,
    "percentile": 0.871,
-   "elo_7d_change": -1.7,
+   "elo_7d_change": 3.9,
    "win_prob_vs_average": 0.5617
   },
   {
@@ -81,7 +81,7 @@
    "elo": 1527.8,
    "rank": 8,
    "percentile": 0.7742,
-   "elo_7d_change": 4.5,
+   "elo_7d_change": 8.7,
    "win_prob_vs_average": 0.5507
   },
   {
@@ -91,28 +91,28 @@
    "elo": 1520.4,
    "rank": 9,
    "percentile": 0.7419,
-   "elo_7d_change": 9.5,
+   "elo_7d_change": 5.3,
    "win_prob_vs_average": 0.54
-  },
-  {
-   "team_id": 8,
-   "abbrev": "MTL",
-   "name": "Montr\u00e9al Canadiens",
-   "elo": 1519.2,
-   "rank": 10,
-   "percentile": 0.7097,
-   "elo_7d_change": -12.6,
-   "win_prob_vs_average": 0.5384
   },
   {
    "team_id": 1,
    "abbrev": "NJD",
    "name": "New Jersey Devils",
    "elo": 1517.8,
+   "rank": 10,
+   "percentile": 0.7097,
+   "elo_7d_change": 9.0,
+   "win_prob_vs_average": 0.5363
+  },
+  {
+   "team_id": 8,
+   "abbrev": "MTL",
+   "name": "Montr\u00e9al Canadiens",
+   "elo": 1516.4,
    "rank": 11,
    "percentile": 0.6774,
-   "elo_7d_change": 9.7,
-   "win_prob_vs_average": 0.5363
+   "elo_7d_change": -9.2,
+   "win_prob_vs_average": 0.5344
   },
   {
    "team_id": 7,
@@ -121,7 +121,7 @@
    "elo": 1515.0,
    "rank": 12,
    "percentile": 0.6452,
-   "elo_7d_change": -2.3,
+   "elo_7d_change": -7.7,
    "win_prob_vs_average": 0.5323
   },
   {
@@ -131,7 +131,7 @@
    "elo": 1511.9,
    "rank": 13,
    "percentile": 0.6129,
-   "elo_7d_change": 11.1,
+   "elo_7d_change": 5.9,
    "win_prob_vs_average": 0.5279
   },
   {
@@ -141,28 +141,28 @@
    "elo": 1507.0,
    "rank": 14,
    "percentile": 0.5806,
-   "elo_7d_change": -16.4,
+   "elo_7d_change": -11.0,
    "win_prob_vs_average": 0.5208
   },
   {
    "team_id": 19,
    "abbrev": "STL",
    "name": "St. Louis Blues",
-   "elo": 1503.9,
+   "elo": 1500.6,
    "rank": 15,
    "percentile": 0.5484,
-   "elo_7d_change": -2.7,
-   "win_prob_vs_average": 0.5164
+   "elo_7d_change": -5.1,
+   "win_prob_vs_average": 0.5116
   },
   {
    "team_id": 53,
    "abbrev": "UTA",
    "name": "Utah Hockey Club",
-   "elo": 1499.2,
+   "elo": 1499.8,
    "rank": 16,
    "percentile": 0.5161,
-   "elo_7d_change": -0.0,
-   "win_prob_vs_average": 0.5097
+   "elo_7d_change": -3.2,
+   "win_prob_vs_average": 0.5105
   },
   {
    "team_id": 18,
@@ -171,18 +171,18 @@
    "elo": 1490.6,
    "rank": 17,
    "percentile": 0.4839,
-   "elo_7d_change": 4.7,
+   "elo_7d_change": -0.8,
    "win_prob_vs_average": 0.4972
   },
   {
    "team_id": 52,
    "abbrev": "WPG",
    "name": "Winnipeg Jets",
-   "elo": 1486.9,
+   "elo": 1486.4,
    "rank": 18,
    "percentile": 0.4516,
-   "elo_7d_change": 7.7,
-   "win_prob_vs_average": 0.4919
+   "elo_7d_change": 1.7,
+   "win_prob_vs_average": 0.4912
   },
   {
    "team_id": 3,
@@ -191,18 +191,18 @@
    "elo": 1485.6,
    "rank": 19,
    "percentile": 0.4194,
-   "elo_7d_change": -6.5,
+   "elo_7d_change": -1.1,
    "win_prob_vs_average": 0.4901
   },
   {
    "team_id": 5,
    "abbrev": "PIT",
    "name": "Pittsburgh Penguins",
-   "elo": 1468.3,
+   "elo": 1471.7,
    "rank": 20,
    "percentile": 0.3871,
-   "elo_7d_change": 1.2,
-   "win_prob_vs_average": 0.4652
+   "elo_7d_change": 11.1,
+   "win_prob_vs_average": 0.47
   },
   {
    "team_id": 26,
@@ -221,7 +221,7 @@
    "elo": 1464.4,
    "rank": 22,
    "percentile": 0.3226,
-   "elo_7d_change": 0.7,
+   "elo_7d_change": -3.3,
    "win_prob_vs_average": 0.4596
   },
   {
@@ -231,7 +231,7 @@
    "elo": 1464.3,
    "rank": 23,
    "percentile": 0.2903,
-   "elo_7d_change": -5.5,
+   "elo_7d_change": -4.8,
    "win_prob_vs_average": 0.4595
   },
   {
@@ -241,7 +241,7 @@
    "elo": 1463.8,
    "rank": 24,
    "percentile": 0.2581,
-   "elo_7d_change": -5.8,
+   "elo_7d_change": -6.7,
    "win_prob_vs_average": 0.4588
   },
   {
@@ -251,7 +251,7 @@
    "elo": 1462.3,
    "rank": 25,
    "percentile": 0.2258,
-   "elo_7d_change": -4.8,
+   "elo_7d_change": 0.4,
    "win_prob_vs_average": 0.4567
   },
   {
@@ -271,7 +271,7 @@
    "elo": 1449.6,
    "rank": 27,
    "percentile": 0.1613,
-   "elo_7d_change": -3.4,
+   "elo_7d_change": 2.1,
    "win_prob_vs_average": 0.4386
   },
   {
@@ -281,7 +281,7 @@
    "elo": 1445.0,
    "rank": 28,
    "percentile": 0.129,
-   "elo_7d_change": -0.2,
+   "elo_7d_change": -7.2,
    "win_prob_vs_average": 0.432
   },
   {
@@ -291,7 +291,7 @@
    "elo": 1443.5,
    "rank": 29,
    "percentile": 0.0968,
-   "elo_7d_change": 6.5,
+   "elo_7d_change": -0.1,
    "win_prob_vs_average": 0.4299
   },
   {
@@ -301,7 +301,7 @@
    "elo": 1416.9,
    "rank": 30,
    "percentile": 0.0645,
-   "elo_7d_change": 12.8,
+   "elo_7d_change": 7.3,
    "win_prob_vs_average": 0.3928
   },
   {
@@ -311,7 +311,7 @@
    "elo": 1416.5,
    "rank": 31,
    "percentile": 0.0323,
-   "elo_7d_change": -5.9,
+   "elo_7d_change": 1.1,
    "win_prob_vs_average": 0.3923
   },
   {
@@ -321,7 +321,7 @@
    "elo": 1354.0,
    "rank": 32,
    "percentile": 0.0,
-   "elo_7d_change": -9.6,
+   "elo_7d_change": -5.6,
    "win_prob_vs_average": 0.3105
   }
  ]

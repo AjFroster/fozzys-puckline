@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-02T08:36:45Z",
+ "generated_at": "2026-12-03T13:12:02Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-04",
  "games": [
@@ -53,8 +53,8 @@
    "venue": "Enterprise Center",
    "home": {
     "abbrev": "STL",
-    "elo": 1503.9,
-    "rest_days": 6,
+    "elo": 1500.6,
+    "rest_days": 2,
     "b2b": false
    },
    "away": {
@@ -64,25 +64,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6559,
-    "away_win_prob": 0.3441,
-    "home_ml_fair": -191,
-    "away_ml_fair": 191,
-    "home_decimal_fair": 1.525,
-    "away_decimal_fair": 2.906,
-    "exp_goals_home": 3.389,
+    "home_win_prob": 0.6515,
+    "away_win_prob": 0.3485,
+    "home_ml_fair": -187,
+    "away_ml_fair": 187,
+    "home_decimal_fair": 1.535,
+    "away_decimal_fair": 2.869,
+    "exp_goals_home": 3.371,
     "exp_goals_away": 2.603,
-    "exp_total": 6.203,
+    "exp_total": 6.186,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4582,
+    "fair_line_p_over": 0.4552,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5611
+      "p_over": 0.558
      },
      {
       "line": 6.5,
-      "p_over": 0.4582
+      "p_over": 0.4552
      }
     ]
    },

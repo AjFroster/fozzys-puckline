@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-02T08:36:45Z",
+ "generated_at": "2026-12-03T13:12:02Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-03",
  "games": [
@@ -437,30 +437,30 @@
    },
    "away": {
     "abbrev": "UTA",
-    "elo": 1499.2,
-    "rest_days": 5,
-    "b2b": false
+    "elo": 1499.8,
+    "rest_days": 1,
+    "b2b": true
    },
    "prediction": {
-    "home_win_prob": 0.5792,
-    "away_win_prob": 0.4208,
-    "home_ml_fair": -138,
-    "away_ml_fair": 138,
-    "home_decimal_fair": 1.727,
-    "away_decimal_fair": 2.376,
-    "exp_goals_home": 3.445,
-    "exp_goals_away": 2.935,
-    "exp_total": 6.588,
+    "home_win_prob": 0.6131,
+    "away_win_prob": 0.3869,
+    "home_ml_fair": -158,
+    "away_ml_fair": 158,
+    "home_decimal_fair": 1.631,
+    "away_decimal_fair": 2.585,
+    "exp_goals_home": 3.474,
+    "exp_goals_away": 2.96,
+    "exp_total": 6.641,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5257,
+    "fair_line_p_over": 0.5346,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6253
+      "p_over": 0.6338
      },
      {
       "line": 6.5,
-      "p_over": 0.5257
+      "p_over": 0.5346
      }
     ]
    },

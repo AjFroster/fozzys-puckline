@@ -1,24 +1,24 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-02T08:36:45Z",
+ "generated_at": "2026-12-03T13:12:02Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "complete": false,
- "through": "2026-12-01",
+ "through": "2026-12-02",
  "rolling_window": 100,
  "summary": {
-  "date": "2026-12-01",
-  "games_today": 9,
-  "correct_today": 7,
-  "games": 434,
-  "correct": 248,
-  "accuracy": 0.5714,
-  "log_loss": 0.6665,
-  "baseline_log_loss": 0.69247,
-  "brier": 0.237,
-  "over_under_hit_rate": 0.53,
-  "rolling_accuracy": 0.5,
-  "rolling_log_loss": 0.68504
+  "date": "2026-12-02",
+  "games_today": 3,
+  "correct_today": 1,
+  "games": 437,
+  "correct": 249,
+  "accuracy": 0.5698,
+  "log_loss": 0.6669,
+  "baseline_log_loss": 0.69256,
+  "brier": 0.2372,
+  "over_under_hit_rate": 0.5286,
+  "rolling_accuracy": 0.49,
+  "rolling_log_loss": 0.68824
  },
  "points": [
   {
@@ -874,6 +874,20 @@
    "over_under_hit_rate": 0.53,
    "rolling_accuracy": 0.5,
    "rolling_log_loss": 0.68504
+  },
+  {
+   "date": "2026-12-02",
+   "games_today": 3,
+   "correct_today": 1,
+   "games": 437,
+   "correct": 249,
+   "accuracy": 0.5698,
+   "log_loss": 0.6669,
+   "baseline_log_loss": 0.69256,
+   "brier": 0.2372,
+   "over_under_hit_rate": 0.5286,
+   "rolling_accuracy": 0.49,
+   "rolling_log_loss": 0.68824
   }
  ],
  "calibration": [
@@ -904,10 +918,10 @@
   {
    "lower": 0.5,
    "upper": 0.6,
-   "count": 180,
-   "mean_predicted": 0.5472,
-   "observed": 0.5056,
-   "z": 1.119
+   "count": 183,
+   "mean_predicted": 0.5473,
+   "observed": 0.5027,
+   "z": 1.204
   },
   {
    "lower": 0.6,
@@ -926,7 +940,7 @@
    "z": 1.045
   }
  ],
- "worst_calibration_z": 1.119,
+ "worst_calibration_z": 1.204,
  "calibration_threshold": 2.394,
  "well_calibrated": true,
  "biggest_misses": [

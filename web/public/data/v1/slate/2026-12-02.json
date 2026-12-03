@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-02T08:36:45Z",
+ "generated_at": "2026-12-03T13:12:02Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-02",
  "games": [
   {
    "game_id": 2026020445,
    "start_utc": "2026-12-03T00:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Centre Bell",
    "home": {
     "abbrev": "MTL",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 1,
+    "away_score": 2,
+    "last_period": "REG",
+    "total_goals": 3,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020446,
    "start_utc": "2026-12-03T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Enterprise Center",
    "home": {
     "abbrev": "STL",
@@ -71,7 +77,7 @@
     "home_decimal_fair": 1.706,
     "away_decimal_fair": 2.417,
     "exp_goals_home": 3.377,
-    "exp_goals_away": 2.838,
+    "exp_goals_away": 2.839,
     "exp_total": 6.427,
     "fair_total_line": 6.5,
     "fair_line_p_over": 0.4981,
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 3,
+    "last_period": "REG",
+    "total_goals": 5,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020447,
    "start_utc": "2026-12-03T02:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Delta Center",
    "home": {
     "abbrev": "UTA",
@@ -114,21 +126,27 @@
     "away_decimal_fair": 2.24,
     "exp_goals_home": 3.311,
     "exp_goals_away": 2.948,
-    "exp_total": 6.471,
+    "exp_total": 6.472,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5061,
+    "fair_line_p_over": 0.5063,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6058
+      "p_over": 0.606
      },
      {
       "line": 6.5,
-      "p_over": 0.5061
+      "p_over": 0.5063
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 6,
+    "away_score": 5,
+    "last_period": "SO",
+    "total_goals": 11,
+    "home_won": true
+   }
   }
  ]
 }
