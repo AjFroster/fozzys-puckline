@@ -1,0 +1,176 @@
+{
+ "schema": "1.0.0",
+ "generated_at": "2026-12-04T19:39:16Z",
+ "model_version": "elo-1.0+cmp-1.0/ec1c67c",
+ "date": "2026-12-11",
+ "games": [
+  {
+   "game_id": 2026020510,
+   "start_utc": "2026-12-12T00:00:00Z",
+   "state": "FUT",
+   "venue": "Little Caesars Arena",
+   "home": {
+    "abbrev": "DET",
+    "elo": 1459.9,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NYR",
+    "elo": 1491.5,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4905,
+    "away_win_prob": 0.5095,
+    "home_ml_fair": 104,
+    "away_ml_fair": -104,
+    "home_decimal_fair": 2.039,
+    "away_decimal_fair": 1.963,
+    "exp_goals_home": 2.768,
+    "exp_goals_away": 2.842,
+    "exp_total": 5.838,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.4934,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.4934
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.3951
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020511,
+   "start_utc": "2026-12-12T00:00:00Z",
+   "state": "FUT",
+   "venue": "Xfinity Mobile Arena",
+   "home": {
+    "abbrev": "PHI",
+    "elo": 1459.3,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "CGY",
+    "elo": 1438.0,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5663,
+    "away_win_prob": 0.4337,
+    "home_ml_fair": -131,
+    "away_ml_fair": 131,
+    "home_decimal_fair": 1.766,
+    "away_decimal_fair": 2.306,
+    "exp_goals_home": 2.966,
+    "exp_goals_away": 2.627,
+    "exp_total": 5.82,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.4903,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.4903
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.3915
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020512,
+   "start_utc": "2026-12-12T00:00:00Z",
+   "state": "FUT",
+   "venue": "Lenovo Center",
+   "home": {
+    "abbrev": "CAR",
+    "elo": 1611.0,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NYI",
+    "elo": 1466.8,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.7259,
+    "away_win_prob": 0.2741,
+    "home_ml_fair": -265,
+    "away_ml_fair": 265,
+    "home_decimal_fair": 1.378,
+    "away_decimal_fair": 3.648,
+    "exp_goals_home": 3.505,
+    "exp_goals_away": 2.411,
+    "exp_total": 6.122,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5481,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5481
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4423
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020513,
+   "start_utc": "2026-12-12T03:00:00Z",
+   "state": "FUT",
+   "venue": "SAP Center at San Jose",
+   "home": {
+    "abbrev": "SJS",
+    "elo": 1410.6,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "LAK",
+    "elo": 1463.6,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4598,
+    "away_win_prob": 0.5402,
+    "home_ml_fair": 117,
+    "away_ml_fair": -117,
+    "home_decimal_fair": 2.175,
+    "away_decimal_fair": 1.851,
+    "exp_goals_home": 3.003,
+    "exp_goals_away": 3.15,
+    "exp_total": 6.369,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4887,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5883
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4887
+     }
+    ]
+   },
+   "result": null
+  }
+ ]
+}
