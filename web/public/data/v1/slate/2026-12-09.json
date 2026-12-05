@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-04T19:39:16Z",
+ "generated_at": "2026-12-05T19:09:29Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-09",
  "games": [
@@ -101,30 +101,30 @@
    },
    "away": {
     "abbrev": "SJS",
-    "elo": 1410.6,
-    "rest_days": 6,
+    "elo": 1414.2,
+    "rest_days": 5,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6104,
-    "away_win_prob": 0.3896,
-    "home_ml_fair": -157,
-    "away_ml_fair": 157,
-    "home_decimal_fair": 1.638,
-    "away_decimal_fair": 2.567,
-    "exp_goals_home": 3.43,
-    "exp_goals_away": 2.757,
-    "exp_total": 6.398,
+    "home_win_prob": 0.6056,
+    "away_win_prob": 0.3944,
+    "home_ml_fair": -154,
+    "away_ml_fair": 154,
+    "home_decimal_fair": 1.651,
+    "away_decimal_fair": 2.535,
+    "exp_goals_home": 3.404,
+    "exp_goals_away": 2.761,
+    "exp_total": 6.376,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4926,
+    "fair_line_p_over": 0.4889,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5942
+      "p_over": 0.5903
      },
      {
       "line": 6.5,
-      "p_over": 0.4926
+      "p_over": 0.4889
      }
     ]
    },

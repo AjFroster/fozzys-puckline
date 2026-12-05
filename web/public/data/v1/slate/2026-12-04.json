@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-04T19:39:16Z",
+ "generated_at": "2026-12-05T19:09:29Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-04",
  "games": [
   {
    "game_id": 2026020460,
    "start_utc": "2026-12-05T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "UBS Arena",
    "home": {
     "abbrev": "NYI",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 3,
+    "last_period": "REG",
+    "total_goals": 5,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020461,
    "start_utc": "2026-12-05T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Enterprise Center",
    "home": {
     "abbrev": "STL",
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 0,
+    "last_period": "REG",
+    "total_goals": 3,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020462,
    "start_utc": "2026-12-05T02:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Rogers Arena",
    "home": {
     "abbrev": "VAN",
@@ -128,12 +140,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 6,
+    "last_period": "REG",
+    "total_goals": 10,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020463,
    "start_utc": "2026-12-05T03:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Honda Center",
    "home": {
     "abbrev": "ANA",
@@ -170,7 +188,13 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 7,
+    "away_score": 4,
+    "last_period": "REG",
+    "total_goals": 11,
+    "home_won": true
+   }
   }
  ]
 }

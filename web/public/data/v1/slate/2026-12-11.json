@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-04T19:39:16Z",
+ "generated_at": "2026-12-05T19:09:29Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-11",
  "games": [
@@ -101,30 +101,30 @@
    },
    "away": {
     "abbrev": "NYI",
-    "elo": 1466.8,
-    "rest_days": 8,
+    "elo": 1463.2,
+    "rest_days": 7,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.7259,
-    "away_win_prob": 0.2741,
-    "home_ml_fair": -265,
-    "away_ml_fair": 265,
-    "home_decimal_fair": 1.378,
-    "away_decimal_fair": 3.648,
-    "exp_goals_home": 3.505,
-    "exp_goals_away": 2.411,
-    "exp_total": 6.122,
+    "home_win_prob": 0.73,
+    "away_win_prob": 0.27,
+    "home_ml_fair": -270,
+    "away_ml_fair": 270,
+    "home_decimal_fair": 1.37,
+    "away_decimal_fair": 3.703,
+    "exp_goals_home": 3.507,
+    "exp_goals_away": 2.401,
+    "exp_total": 6.112,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5481,
+    "fair_line_p_over": 0.5465,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5481
+      "p_over": 0.5465
      },
      {
       "line": 6.5,
-      "p_over": 0.4423
+      "p_over": 0.4406
      }
     ]
    },
@@ -137,8 +137,8 @@
    "venue": "SAP Center at San Jose",
    "home": {
     "abbrev": "SJS",
-    "elo": 1410.6,
-    "rest_days": 8,
+    "elo": 1414.2,
+    "rest_days": 7,
     "b2b": false
    },
    "away": {
@@ -148,25 +148,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4598,
-    "away_win_prob": 0.5402,
-    "home_ml_fair": 117,
-    "away_ml_fair": -117,
-    "home_decimal_fair": 2.175,
-    "away_decimal_fair": 1.851,
-    "exp_goals_home": 3.003,
-    "exp_goals_away": 3.15,
-    "exp_total": 6.369,
+    "home_win_prob": 0.4649,
+    "away_win_prob": 0.5351,
+    "home_ml_fair": 115,
+    "away_ml_fair": -115,
+    "home_decimal_fair": 2.151,
+    "away_decimal_fair": 1.869,
+    "exp_goals_home": 3.007,
+    "exp_goals_away": 3.126,
+    "exp_total": 6.349,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4887,
+    "fair_line_p_over": 0.4852,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5883
+      "p_over": 0.5848
      },
      {
       "line": 6.5,
-      "p_over": 0.4887
+      "p_over": 0.4852
      }
     ]
    },
