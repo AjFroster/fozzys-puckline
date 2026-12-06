@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-05T19:09:29Z",
+ "generated_at": "2026-12-06T19:07:10Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-09",
  "games": [
@@ -11,36 +11,36 @@
    "venue": "Prudential Center",
    "home": {
     "abbrev": "NJD",
-    "elo": 1525.0,
-    "rest_days": 6,
+    "elo": 1530.0,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
     "abbrev": "DET",
-    "elo": 1459.9,
-    "rest_days": 6,
+    "elo": 1455.6,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6269,
-    "away_win_prob": 0.3731,
-    "home_ml_fair": -168,
-    "away_ml_fair": 168,
-    "home_decimal_fair": 1.595,
-    "away_decimal_fair": 2.68,
-    "exp_goals_home": 3.256,
-    "exp_goals_away": 2.576,
-    "exp_total": 6.049,
-    "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5332,
+    "home_win_prob": 0.6393,
+    "away_win_prob": 0.3607,
+    "home_ml_fair": -177,
+    "away_ml_fair": 177,
+    "home_decimal_fair": 1.564,
+    "away_decimal_fair": 2.772,
+    "exp_goals_home": 3.368,
+    "exp_goals_away": 2.597,
+    "exp_total": 6.177,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4537,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5332
+      "p_over": 0.5564
      },
      {
       "line": 6.5,
-      "p_over": 0.4313
+      "p_over": 0.4537
      }
     ]
    },
@@ -53,36 +53,36 @@
    "venue": "American Airlines Center",
    "home": {
     "abbrev": "DAL",
-    "elo": 1532.2,
-    "rest_days": 6,
+    "elo": 1534.9,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
     "abbrev": "TOR",
-    "elo": 1455.8,
-    "rest_days": 6,
+    "elo": 1456.3,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6419,
-    "away_win_prob": 0.3581,
-    "home_ml_fair": -179,
-    "away_ml_fair": 179,
-    "home_decimal_fair": 1.558,
-    "away_decimal_fair": 2.792,
-    "exp_goals_home": 3.209,
-    "exp_goals_away": 2.634,
-    "exp_total": 6.061,
+    "home_win_prob": 0.6448,
+    "away_win_prob": 0.3552,
+    "home_ml_fair": -182,
+    "away_ml_fair": 182,
+    "home_decimal_fair": 1.551,
+    "away_decimal_fair": 2.816,
+    "exp_goals_home": 3.241,
+    "exp_goals_away": 2.625,
+    "exp_total": 6.083,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5351,
+    "fair_line_p_over": 0.5392,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5351
+      "p_over": 0.5392
      },
      {
       "line": 6.5,
-      "p_over": 0.4339
+      "p_over": 0.4376
      }
     ]
    },
@@ -95,8 +95,8 @@
    "venue": "Crypto.com Arena",
    "home": {
     "abbrev": "LAK",
-    "elo": 1463.6,
-    "rest_days": 6,
+    "elo": 1469.3,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
@@ -106,25 +106,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6056,
-    "away_win_prob": 0.3944,
-    "home_ml_fair": -154,
-    "away_ml_fair": 154,
-    "home_decimal_fair": 1.651,
-    "away_decimal_fair": 2.535,
-    "exp_goals_home": 3.404,
-    "exp_goals_away": 2.761,
-    "exp_total": 6.376,
+    "home_win_prob": 0.6133,
+    "away_win_prob": 0.3867,
+    "home_ml_fair": -159,
+    "away_ml_fair": 159,
+    "home_decimal_fair": 1.631,
+    "away_decimal_fair": 2.586,
+    "exp_goals_home": 3.425,
+    "exp_goals_away": 2.732,
+    "exp_total": 6.367,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4889,
+    "fair_line_p_over": 0.4872,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5903
+      "p_over": 0.589
      },
      {
       "line": 6.5,
-      "p_over": 0.4889
+      "p_over": 0.4872
      }
     ]
    },
