@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-08T00:24:33Z",
+ "generated_at": "2026-12-08T22:15:58Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "complete": false,
@@ -8,17 +8,17 @@
  "rolling_window": 100,
  "summary": {
   "date": "2026-12-07",
-  "games_today": 1,
-  "correct_today": 1,
-  "games": 466,
-  "correct": 271,
-  "accuracy": 0.5815,
-  "log_loss": 0.66236,
-  "baseline_log_loss": 0.6927,
-  "brier": 0.23498,
-  "over_under_hit_rate": 0.5258,
-  "rolling_accuracy": 0.57,
-  "rolling_log_loss": 0.65579
+  "games_today": 4,
+  "correct_today": 3,
+  "games": 469,
+  "correct": 273,
+  "accuracy": 0.5821,
+  "log_loss": 0.6624,
+  "baseline_log_loss": 0.69287,
+  "brier": 0.23501,
+  "over_under_hit_rate": 0.5245,
+  "rolling_accuracy": 0.58,
+  "rolling_log_loss": 0.6532
  },
  "points": [
   {
@@ -933,17 +933,17 @@
   },
   {
    "date": "2026-12-07",
-   "games_today": 1,
-   "correct_today": 1,
-   "games": 466,
-   "correct": 271,
-   "accuracy": 0.5815,
-   "log_loss": 0.66236,
-   "baseline_log_loss": 0.6927,
-   "brier": 0.23498,
-   "over_under_hit_rate": 0.5258,
-   "rolling_accuracy": 0.57,
-   "rolling_log_loss": 0.65579
+   "games_today": 4,
+   "correct_today": 3,
+   "games": 469,
+   "correct": 273,
+   "accuracy": 0.5821,
+   "log_loss": 0.6624,
+   "baseline_log_loss": 0.69287,
+   "brier": 0.23501,
+   "over_under_hit_rate": 0.5245,
+   "rolling_accuracy": 0.58,
+   "rolling_log_loss": 0.6532
   }
  ],
  "calibration": [
@@ -958,18 +958,18 @@
   {
    "lower": 0.3,
    "upper": 0.4,
-   "count": 26,
-   "mean_predicted": 0.3591,
-   "observed": 0.2308,
-   "z": 1.553
+   "count": 27,
+   "mean_predicted": 0.3572,
+   "observed": 0.2222,
+   "z": 1.687
   },
   {
    "lower": 0.4,
    "upper": 0.5,
-   "count": 124,
-   "mean_predicted": 0.457,
-   "observed": 0.4355,
-   "z": 0.483
+   "count": 125,
+   "mean_predicted": 0.4572,
+   "observed": 0.432,
+   "z": 0.568
   },
   {
    "lower": 0.5,
@@ -982,10 +982,10 @@
   {
    "lower": 0.6,
    "upper": 0.7,
-   "count": 108,
-   "mean_predicted": 0.6399,
-   "observed": 0.6574,
-   "z": 0.383
+   "count": 109,
+   "mean_predicted": 0.6398,
+   "observed": 0.6514,
+   "z": 0.254
   },
   {
    "lower": 0.7,

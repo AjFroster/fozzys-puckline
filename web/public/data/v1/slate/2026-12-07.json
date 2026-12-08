@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-08T00:24:33Z",
+ "generated_at": "2026-12-08T22:15:58Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-07",
  "games": [
@@ -55,7 +55,7 @@
   {
    "game_id": 2026020483,
    "start_utc": "2026-12-08T00:00:00Z",
-   "state": "LIVE",
+   "state": "OFF",
    "venue": "Benchmark International Arena",
    "home": {
     "abbrev": "TBL",
@@ -92,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 3,
+    "last_period": "SO",
+    "total_goals": 5,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020484,
    "start_utc": "2026-12-08T00:00:00Z",
-   "state": "LIVE",
+   "state": "OFF",
    "venue": "Madison Square Garden",
    "home": {
     "abbrev": "NYR",
@@ -134,12 +140,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 9,
+    "last_period": "REG",
+    "total_goals": 11,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020485,
    "start_utc": "2026-12-08T02:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Rogers Arena",
    "home": {
     "abbrev": "VAN",
@@ -176,7 +188,13 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 4,
+    "last_period": "REG",
+    "total_goals": 6,
+    "home_won": false
+   }
   }
  ]
 }
