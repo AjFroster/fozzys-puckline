@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-06T19:07:10Z",
+ "generated_at": "2026-12-08T00:24:33Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-08",
  "games": [
@@ -30,17 +30,17 @@
     "away_decimal_fair": 2.049,
     "exp_goals_home": 2.898,
     "exp_goals_away": 2.961,
-    "exp_total": 6.082,
+    "exp_total": 6.083,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5379,
+    "fair_line_p_over": 0.5381,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5379
+      "p_over": 0.5381
      },
      {
       "line": 6.5,
-      "p_over": 0.4384
+      "p_over": 0.4386
      }
     ]
    },
@@ -196,7 +196,7 @@
     "away_ml_fair": 135,
     "home_decimal_fair": 1.743,
     "away_decimal_fair": 2.346,
-    "exp_goals_home": 3.086,
+    "exp_goals_home": 3.087,
     "exp_goals_away": 2.702,
     "exp_total": 6.011,
     "fair_total_line": 5.5,
@@ -238,7 +238,7 @@
     "away_ml_fair": 162,
     "home_decimal_fair": 1.619,
     "away_decimal_fair": 2.616,
-    "exp_goals_home": 3.39,
+    "exp_goals_home": 3.391,
     "exp_goals_away": 2.751,
     "exp_total": 6.352,
     "fair_total_line": 6.5,
@@ -270,29 +270,29 @@
    "away": {
     "abbrev": "COL",
     "elo": 1588.5,
-    "rest_days": 3,
-    "b2b": false
+    "rest_days": 1,
+    "b2b": true
    },
    "prediction": {
-    "home_win_prob": 0.4149,
-    "away_win_prob": 0.5851,
-    "home_ml_fair": 141,
-    "away_ml_fair": -141,
-    "home_decimal_fair": 2.41,
-    "away_decimal_fair": 1.709,
-    "exp_goals_home": 2.885,
-    "exp_goals_away": 3.161,
-    "exp_total": 6.263,
+    "home_win_prob": 0.4502,
+    "away_win_prob": 0.5498,
+    "home_ml_fair": 122,
+    "away_ml_fair": -122,
+    "home_decimal_fair": 2.221,
+    "away_decimal_fair": 1.819,
+    "exp_goals_home": 2.859,
+    "exp_goals_away": 3.123,
+    "exp_total": 6.201,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.47,
+    "fair_line_p_over": 0.4593,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5701
+      "p_over": 0.5593
      },
      {
       "line": 6.5,
-      "p_over": 0.47
+      "p_over": 0.4593
      }
     ]
    },

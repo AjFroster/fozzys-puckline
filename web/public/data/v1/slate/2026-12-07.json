@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-06T19:07:10Z",
+ "generated_at": "2026-12-08T00:24:33Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-07",
  "games": [
   {
    "game_id": 2026020482,
    "start_utc": "2026-12-07T18:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "UBS Arena",
    "home": {
     "abbrev": "NYI",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 1,
+    "away_score": 2,
+    "last_period": "SO",
+    "total_goals": 3,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020483,
    "start_utc": "2026-12-08T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Benchmark International Arena",
    "home": {
     "abbrev": "TBL",
@@ -70,7 +76,7 @@
     "away_ml_fair": 169,
     "home_decimal_fair": 1.592,
     "away_decimal_fair": 2.69,
-    "exp_goals_home": 3.062,
+    "exp_goals_home": 3.063,
     "exp_goals_away": 2.508,
     "exp_total": 5.795,
     "fair_total_line": 5.5,
@@ -91,7 +97,7 @@
   {
    "game_id": 2026020484,
    "start_utc": "2026-12-08T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Madison Square Garden",
    "home": {
     "abbrev": "NYR",
@@ -113,7 +119,7 @@
     "home_decimal_fair": 2.083,
     "away_decimal_fair": 1.924,
     "exp_goals_home": 3.101,
-    "exp_goals_away": 2.994,
+    "exp_goals_away": 2.995,
     "exp_total": 6.312,
     "fair_total_line": 6.5,
     "fair_line_p_over": 0.4789,

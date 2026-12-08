@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-06T19:07:10Z",
+ "generated_at": "2026-12-08T00:24:33Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -22,7 +22,7 @@
    "rank": 2,
    "percentile": 0.9677,
    "elo_7d_change": 9.6,
-   "win_prob_vs_average": 0.6347
+   "win_prob_vs_average": 0.6348
   },
   {
    "team_id": 30,
@@ -31,7 +31,7 @@
    "elo": 1566.6,
    "rank": 3,
    "percentile": 0.9355,
-   "elo_7d_change": 1.2,
+   "elo_7d_change": 5.2,
    "win_prob_vs_average": 0.6051
   },
   {
@@ -91,7 +91,7 @@
    "elo": 1527.1,
    "rank": 9,
    "percentile": 0.7419,
-   "elo_7d_change": 1.9,
+   "elo_7d_change": -0.8,
    "win_prob_vs_average": 0.5496
   },
   {
@@ -141,7 +141,7 @@
    "elo": 1511.2,
    "rank": 14,
    "percentile": 0.5806,
-   "elo_7d_change": -1.0,
+   "elo_7d_change": -0.5,
    "win_prob_vs_average": 0.5269
   },
   {
@@ -161,7 +161,7 @@
    "elo": 1492.7,
    "rank": 16,
    "percentile": 0.5161,
-   "elo_7d_change": -0.6,
+   "elo_7d_change": 2.1,
    "win_prob_vs_average": 0.5003
   },
   {
@@ -231,8 +231,8 @@
    "elo": 1463.2,
    "rank": 23,
    "percentile": 0.2903,
-   "elo_7d_change": -5.7,
-   "win_prob_vs_average": 0.458
+   "elo_7d_change": -5.8,
+   "win_prob_vs_average": 0.4579
   },
   {
    "team_id": 4,
@@ -311,7 +311,7 @@
    "elo": 1408.2,
    "rank": 31,
    "percentile": 0.0323,
-   "elo_7d_change": -4.6,
+   "elo_7d_change": -8.6,
    "win_prob_vs_average": 0.3811
   },
   {
@@ -321,7 +321,7 @@
    "elo": 1348.5,
    "rank": 32,
    "percentile": 0.0,
-   "elo_7d_change": -7.7,
+   "elo_7d_change": -8.2,
    "win_prob_vs_average": 0.3038
   }
  ]
