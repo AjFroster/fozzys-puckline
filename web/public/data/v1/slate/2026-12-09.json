@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-08T22:15:58Z",
+ "generated_at": "2026-12-10T01:22:08Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-09",
  "games": [
   {
    "game_id": 2026020496,
    "start_utc": "2026-12-10T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Prudential Center",
    "home": {
     "abbrev": "NJD",
@@ -49,7 +49,7 @@
   {
    "game_id": 2026020497,
    "start_utc": "2026-12-10T00:30:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "American Airlines Center",
    "home": {
     "abbrev": "DAL",

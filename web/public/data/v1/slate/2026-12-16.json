@@ -1,0 +1,176 @@
+{
+ "schema": "1.0.0",
+ "generated_at": "2026-12-10T01:22:08Z",
+ "model_version": "elo-1.0+cmp-1.0/ec1c67c",
+ "date": "2026-12-16",
+ "games": [
+  {
+   "game_id": 2026020547,
+   "start_utc": "2026-12-17T00:30:00Z",
+   "state": "FUT",
+   "venue": "Xfinity Mobile Arena",
+   "home": {
+    "abbrev": "PHI",
+    "elo": 1457.6,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NYR",
+    "elo": 1483.3,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4991,
+    "away_win_prob": 0.5009,
+    "home_ml_fair": 100,
+    "away_ml_fair": -100,
+    "home_decimal_fair": 2.004,
+    "away_decimal_fair": 1.996,
+    "exp_goals_home": 2.885,
+    "exp_goals_away": 2.902,
+    "exp_total": 6.011,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5252,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5252
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4259
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020548,
+   "start_utc": "2026-12-17T02:00:00Z",
+   "state": "FUT",
+   "venue": "Ball Arena",
+   "home": {
+    "abbrev": "COL",
+    "elo": 1588.5,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NYI",
+    "elo": 1463.2,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.7038,
+    "away_win_prob": 0.2962,
+    "home_ml_fair": -238,
+    "away_ml_fair": 238,
+    "home_decimal_fair": 1.421,
+    "away_decimal_fair": 3.376,
+    "exp_goals_home": 3.391,
+    "exp_goals_away": 2.445,
+    "exp_total": 6.046,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5339,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5339
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4297
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020549,
+   "start_utc": "2026-12-17T02:00:00Z",
+   "state": "FUT",
+   "venue": "Honda Center",
+   "home": {
+    "abbrev": "ANA",
+    "elo": 1449.8,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "VAN",
+    "elo": 1346.0,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.6774,
+    "away_win_prob": 0.3226,
+    "home_ml_fair": -210,
+    "away_ml_fair": 210,
+    "home_decimal_fair": 1.476,
+    "away_decimal_fair": 3.099,
+    "exp_goals_home": 4.123,
+    "exp_goals_away": 2.955,
+    "exp_total": 7.26,
+    "fair_total_line": 7.5,
+    "fair_line_p_over": 0.41,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.7262
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.6314
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020550,
+   "start_utc": "2026-12-17T03:00:00Z",
+   "state": "FUT",
+   "venue": "T-Mobile Arena",
+   "home": {
+    "abbrev": "VGK",
+    "elo": 1537.3,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "SJS",
+    "elo": 1414.2,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.7011,
+    "away_win_prob": 0.2989,
+    "home_ml_fair": -235,
+    "away_ml_fair": 235,
+    "home_decimal_fair": 1.426,
+    "away_decimal_fair": 3.345,
+    "exp_goals_home": 3.745,
+    "exp_goals_away": 2.612,
+    "exp_total": 6.553,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5174,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.6216
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5174
+     }
+    ]
+   },
+   "result": null
+  }
+ ]
+}
