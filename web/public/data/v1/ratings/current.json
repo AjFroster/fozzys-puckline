@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-11T04:15:58Z",
+ "generated_at": "2026-12-12T04:00:26Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -8,11 +8,11 @@
    "team_id": 12,
    "abbrev": "CAR",
    "name": "Carolina Hurricanes",
-   "elo": 1610.5,
+   "elo": 1610.0,
    "rank": 1,
    "percentile": 1.0,
-   "elo_7d_change": -0.4,
-   "win_prob_vs_average": 0.6636
+   "elo_7d_change": -1.0,
+   "win_prob_vs_average": 0.6629
   },
   {
    "team_id": 21,
@@ -131,7 +131,7 @@
    "elo": 1518.7,
    "rank": 13,
    "percentile": 0.6129,
-   "elo_7d_change": -1.8,
+   "elo_7d_change": -4.6,
    "win_prob_vs_average": 0.5376
   },
   {
@@ -151,7 +151,7 @@
    "elo": 1503.8,
    "rank": 15,
    "percentile": 0.5484,
-   "elo_7d_change": 3.3,
+   "elo_7d_change": 0.0,
    "win_prob_vs_average": 0.5163
   },
   {
@@ -188,11 +188,11 @@
    "team_id": 3,
    "abbrev": "NYR",
    "name": "New York Rangers",
-   "elo": 1483.3,
+   "elo": 1484.1,
    "rank": 19,
    "percentile": 0.4194,
-   "elo_7d_change": -8.2,
-   "win_prob_vs_average": 0.4868
+   "elo_7d_change": -7.4,
+   "win_prob_vs_average": 0.4879
   },
   {
    "team_id": 29,
@@ -225,24 +225,24 @@
    "win_prob_vs_average": 0.4581
   },
   {
-   "team_id": 2,
-   "abbrev": "NYI",
-   "name": "New York Islanders",
-   "elo": 1459.9,
-   "rank": 23,
-   "percentile": 0.2903,
-   "elo_7d_change": -6.9,
-   "win_prob_vs_average": 0.4532
-  },
-  {
    "team_id": 4,
    "abbrev": "PHI",
    "name": "Philadelphia Flyers",
-   "elo": 1457.6,
+   "elo": 1462.6,
+   "rank": 23,
+   "percentile": 0.2903,
+   "elo_7d_change": 3.3,
+   "win_prob_vs_average": 0.4571
+  },
+  {
+   "team_id": 2,
+   "abbrev": "NYI",
+   "name": "New York Islanders",
+   "elo": 1460.4,
    "rank": 24,
    "percentile": 0.2581,
-   "elo_7d_change": -1.7,
-   "win_prob_vs_average": 0.45
+   "elo_7d_change": -2.8,
+   "win_prob_vs_average": 0.454
   },
   {
    "team_id": 10,
@@ -258,11 +258,11 @@
    "team_id": 17,
    "abbrev": "DET",
    "name": "Detroit Red Wings",
-   "elo": 1455.6,
+   "elo": 1454.8,
    "rank": 26,
    "percentile": 0.1935,
-   "elo_7d_change": -4.3,
-   "win_prob_vs_average": 0.4471
+   "elo_7d_change": -5.1,
+   "win_prob_vs_average": 0.4459
   },
   {
    "team_id": 24,
@@ -271,7 +271,7 @@
    "elo": 1451.5,
    "rank": 27,
    "percentile": 0.1613,
-   "elo_7d_change": 6.5,
+   "elo_7d_change": 1.7,
    "win_prob_vs_average": 0.4412
   },
   {
@@ -281,18 +281,18 @@
    "elo": 1448.1,
    "rank": 28,
    "percentile": 0.129,
-   "elo_7d_change": -4.8,
+   "elo_7d_change": 0.0,
    "win_prob_vs_average": 0.4365
   },
   {
    "team_id": 20,
    "abbrev": "CGY",
    "name": "Calgary Flames",
-   "elo": 1434.2,
+   "elo": 1429.3,
    "rank": 29,
    "percentile": 0.0968,
-   "elo_7d_change": -3.8,
-   "win_prob_vs_average": 0.4169
+   "elo_7d_change": -8.7,
+   "win_prob_vs_average": 0.41
   },
   {
    "team_id": 28,
@@ -301,7 +301,7 @@
    "elo": 1414.2,
    "rank": 30,
    "percentile": 0.0645,
-   "elo_7d_change": 3.5,
+   "elo_7d_change": 0.0,
    "win_prob_vs_average": 0.3892
   },
   {
@@ -311,7 +311,7 @@
    "elo": 1404.5,
    "rank": 31,
    "percentile": 0.0323,
-   "elo_7d_change": -7.0,
+   "elo_7d_change": -3.8,
    "win_prob_vs_average": 0.3759
   },
   {
@@ -321,7 +321,7 @@
    "elo": 1346.0,
    "rank": 32,
    "percentile": 0.0,
-   "elo_7d_change": -8.0,
+   "elo_7d_change": -5.2,
    "win_prob_vs_average": 0.3008
   }
  ]

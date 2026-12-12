@@ -1,0 +1,386 @@
+{
+ "schema": "1.0.0",
+ "generated_at": "2026-12-12T04:00:26Z",
+ "model_version": "elo-1.0+cmp-1.0/ec1c67c",
+ "date": "2026-12-19",
+ "games": [
+  {
+   "game_id": 2026020567,
+   "start_utc": "2026-12-19T17:00:00Z",
+   "state": "FUT",
+   "venue": "Prudential Center",
+   "home": {
+    "abbrev": "NJD",
+    "elo": 1537.9,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "BOS",
+    "elo": 1518.8,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5632,
+    "away_win_prob": 0.4368,
+    "home_ml_fair": -129,
+    "away_ml_fair": 129,
+    "home_decimal_fair": 1.775,
+    "away_decimal_fair": 2.29,
+    "exp_goals_home": 3.346,
+    "exp_goals_away": 2.919,
+    "exp_total": 6.476,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5067,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.6066
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5067
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020568,
+   "start_utc": "2026-12-19T18:00:00Z",
+   "state": "FUT",
+   "venue": "Amerant Bank Arena",
+   "home": {
+    "abbrev": "FLA",
+    "elo": 1522.0,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "CGY",
+    "elo": 1429.3,
+    "rest_days": 8,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.6633,
+    "away_win_prob": 0.3367,
+    "home_ml_fair": -197,
+    "away_ml_fair": 197,
+    "home_decimal_fair": 1.508,
+    "away_decimal_fair": 2.97,
+    "exp_goals_home": 3.347,
+    "exp_goals_away": 2.504,
+    "exp_total": 6.063,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5363,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5363
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4331
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020569,
+   "start_utc": "2026-12-19T20:30:00Z",
+   "state": "FUT",
+   "venue": "Rogers Place",
+   "home": {
+    "abbrev": "EDM",
+    "elo": 1541.4,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "UTA",
+    "elo": 1488.7,
+    "rest_days": 14,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.61,
+    "away_win_prob": 0.39,
+    "home_ml_fair": -156,
+    "away_ml_fair": 156,
+    "home_decimal_fair": 1.639,
+    "away_decimal_fair": 2.564,
+    "exp_goals_home": 3.613,
+    "exp_goals_away": 2.873,
+    "exp_total": 6.69,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5421,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.642
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5421
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020570,
+   "start_utc": "2026-12-20T00:00:00Z",
+   "state": "FUT",
+   "venue": "Scotiabank Arena",
+   "home": {
+    "abbrev": "TOR",
+    "elo": 1456.3,
+    "rest_days": 14,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "TBL",
+    "elo": 1529.0,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4318,
+    "away_win_prob": 0.5682,
+    "home_ml_fair": 132,
+    "away_ml_fair": -132,
+    "home_decimal_fair": 2.316,
+    "away_decimal_fair": 1.76,
+    "exp_goals_home": 3.007,
+    "exp_goals_away": 3.005,
+    "exp_total": 6.231,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4648,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5645
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4648
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020571,
+   "start_utc": "2026-12-20T00:00:00Z",
+   "state": "FUT",
+   "venue": "Capital One Arena",
+   "home": {
+    "abbrev": "WSH",
+    "elo": 1517.8,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "STL",
+    "elo": 1503.8,
+    "rest_days": 15,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5558,
+    "away_win_prob": 0.4442,
+    "home_ml_fair": -125,
+    "away_ml_fair": 125,
+    "home_decimal_fair": 1.799,
+    "away_decimal_fair": 2.251,
+    "exp_goals_home": 3.328,
+    "exp_goals_away": 3.011,
+    "exp_total": 6.55,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5196,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.6188
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5196
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020572,
+   "start_utc": "2026-12-20T00:00:00Z",
+   "state": "FUT",
+   "venue": "Nationwide Arena",
+   "home": {
+    "abbrev": "CBJ",
+    "elo": 1480.5,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "LAK",
+    "elo": 1469.3,
+    "rest_days": 14,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5519,
+    "away_win_prob": 0.4481,
+    "home_ml_fair": -123,
+    "away_ml_fair": 123,
+    "home_decimal_fair": 1.812,
+    "away_decimal_fair": 2.232,
+    "exp_goals_home": 2.902,
+    "exp_goals_away": 2.697,
+    "exp_total": 5.827,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.4914,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.4914
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.393
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020573,
+   "start_utc": "2026-12-20T00:00:00Z",
+   "state": "FUT",
+   "venue": "Grand Casino Arena",
+   "home": {
+    "abbrev": "MIN",
+    "elo": 1559.8,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "MTL",
+    "elo": 1518.9,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5937,
+    "away_win_prob": 0.4063,
+    "home_ml_fair": -146,
+    "away_ml_fair": 146,
+    "home_decimal_fair": 1.684,
+    "away_decimal_fair": 2.461,
+    "exp_goals_home": 3.27,
+    "exp_goals_away": 2.586,
+    "exp_total": 6.072,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5374,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5374
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4354
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020574,
+   "start_utc": "2026-12-20T00:00:00Z",
+   "state": "FUT",
+   "venue": "Canada Life Centre",
+   "home": {
+    "abbrev": "WPG",
+    "elo": 1488.0,
+    "rest_days": 9,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "DAL",
+    "elo": 1534.9,
+    "rest_days": 14,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4686,
+    "away_win_prob": 0.5314,
+    "home_ml_fair": 113,
+    "away_ml_fair": -113,
+    "home_decimal_fair": 2.134,
+    "away_decimal_fair": 1.882,
+    "exp_goals_home": 2.865,
+    "exp_goals_away": 2.859,
+    "exp_total": 5.95,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.514,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.514
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.415
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020575,
+   "start_utc": "2026-12-20T03:00:00Z",
+   "state": "FUT",
+   "venue": "Rogers Arena",
+   "home": {
+    "abbrev": "VAN",
+    "elo": 1346.0,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "SJS",
+    "elo": 1414.2,
+    "rest_days": 15,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4381,
+    "away_win_prob": 0.5619,
+    "home_ml_fair": 128,
+    "away_ml_fair": -128,
+    "home_decimal_fair": 2.283,
+    "away_decimal_fair": 1.78,
+    "exp_goals_home": 3.211,
+    "exp_goals_away": 3.283,
+    "exp_total": 6.703,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5456,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.6431
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5456
+     }
+    ]
+   },
+   "result": null
+  }
+ ]
+}
