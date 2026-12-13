@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-12T04:00:26Z",
+ "generated_at": "2026-12-13T02:38:23Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-12",
  "games": [
   {
    "game_id": 2026020514,
    "start_utc": "2026-12-12T18:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "TD Garden",
    "home": {
     "abbrev": "BOS",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 5,
+    "last_period": "REG",
+    "total_goals": 8,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020515,
    "start_utc": "2026-12-12T18:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Nationwide Arena",
    "home": {
     "abbrev": "CBJ",
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 5,
+    "last_period": "REG",
+    "total_goals": 7,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020516,
    "start_utc": "2026-12-12T20:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Benchmark International Arena",
    "home": {
     "abbrev": "TBL",
@@ -116,24 +128,30 @@
     "exp_goals_away": 2.762,
     "exp_total": 6.299,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4759,
+    "fair_line_p_over": 0.4757,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5771
+      "p_over": 0.5769
      },
      {
       "line": 6.5,
-      "p_over": 0.4759
+      "p_over": 0.4757
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 1,
+    "away_score": 2,
+    "last_period": "SO",
+    "total_goals": 3,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020517,
    "start_utc": "2026-12-12T20:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Grand Casino Arena",
    "home": {
     "abbrev": "MIN",
@@ -170,12 +188,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 1,
+    "last_period": "REG",
+    "total_goals": 4,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020518,
    "start_utc": "2026-12-13T00:00:00Z",
-   "state": "FUT",
+   "state": "FINAL",
    "venue": "KeyBank Center",
    "home": {
     "abbrev": "BUF",
@@ -212,12 +236,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 2,
+    "last_period": "OT",
+    "total_goals": 5,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020519,
    "start_utc": "2026-12-13T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Scotiabank Arena",
    "home": {
     "abbrev": "TOR",
@@ -240,17 +270,17 @@
     "away_decimal_fair": 1.747,
     "exp_goals_home": 2.999,
     "exp_goals_away": 3.177,
-    "exp_total": 6.391,
+    "exp_total": 6.392,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4924,
+    "fair_line_p_over": 0.4926,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.592
+      "p_over": 0.5922
      },
      {
       "line": 6.5,
-      "p_over": 0.4924
+      "p_over": 0.4926
      }
     ]
    },
@@ -259,7 +289,7 @@
   {
    "game_id": 2026020520,
    "start_utc": "2026-12-13T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Canadian Tire Centre",
    "home": {
     "abbrev": "OTT",
@@ -301,7 +331,7 @@
   {
    "game_id": 2026020521,
    "start_utc": "2026-12-13T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Little Caesars Arena",
    "home": {
     "abbrev": "DET",
@@ -324,17 +354,17 @@
     "away_decimal_fair": 1.679,
     "exp_goals_home": 2.824,
     "exp_goals_away": 2.936,
-    "exp_total": 5.985,
+    "exp_total": 5.986,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5204,
+    "fair_line_p_over": 0.5206,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5204
+      "p_over": 0.5206
      },
      {
       "line": 6.5,
-      "p_over": 0.4212
+      "p_over": 0.4213
      }
     ]
    },
@@ -343,7 +373,7 @@
   {
    "game_id": 2026020522,
    "start_utc": "2026-12-13T00:00:00Z",
-   "state": "FUT",
+   "state": "FINAL",
    "venue": "United Center",
    "home": {
     "abbrev": "CHI",
@@ -380,12 +410,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 1,
+    "away_score": 7,
+    "last_period": "REG",
+    "total_goals": 8,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020523,
    "start_utc": "2026-12-13T01:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "American Airlines Center",
    "home": {
     "abbrev": "DAL",
@@ -408,17 +444,17 @@
     "away_decimal_fair": 2.381,
     "exp_goals_home": 2.999,
     "exp_goals_away": 2.68,
-    "exp_total": 5.903,
+    "exp_total": 5.904,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5057,
+    "fair_line_p_over": 0.5059,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5057
+      "p_over": 0.5059
      },
      {
       "line": 6.5,
-      "p_over": 0.4064
+      "p_over": 0.4066
      }
     ]
    },
@@ -427,7 +463,7 @@
   {
    "game_id": 2026020524,
    "start_utc": "2026-12-13T02:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Ball Arena",
    "home": {
     "abbrev": "COL",
@@ -469,7 +505,7 @@
   {
    "game_id": 2026020525,
    "start_utc": "2026-12-13T03:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Crypto.com Arena",
    "home": {
     "abbrev": "LAK",
@@ -492,17 +528,17 @@
     "away_decimal_fair": 3.349,
     "exp_goals_home": 3.645,
     "exp_goals_away": 2.611,
-    "exp_total": 6.455,
+    "exp_total": 6.456,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5011,
+    "fair_line_p_over": 0.5013,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6052
+      "p_over": 0.6053
      },
      {
       "line": 6.5,
-      "p_over": 0.5011
+      "p_over": 0.5013
      }
     ]
    },
@@ -511,7 +547,7 @@
   {
    "game_id": 2026020526,
    "start_utc": "2026-12-13T03:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Climate Pledge Arena",
    "home": {
     "abbrev": "SEA",
