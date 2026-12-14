@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-13T02:38:23Z",
+ "generated_at": "2026-12-14T02:23:01Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-13",
  "games": [
   {
    "game_id": 2026020527,
    "start_utc": "2026-12-13T18:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Lenovo Center",
    "home": {
     "abbrev": "CAR",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 1,
+    "last_period": "REG",
+    "total_goals": 5,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020528,
    "start_utc": "2026-12-13T23:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Madison Square Garden",
    "home": {
     "abbrev": "NYR",
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 1,
+    "last_period": "REG",
+    "total_goals": 3,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020529,
    "start_utc": "2026-12-14T00:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Scotiabank Arena",
    "home": {
     "abbrev": "TOR",
@@ -133,7 +145,7 @@
   {
    "game_id": 2026020530,
    "start_utc": "2026-12-14T01:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "Enterprise Center",
    "home": {
     "abbrev": "STL",

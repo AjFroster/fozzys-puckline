@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-13T02:38:23Z",
+ "generated_at": "2026-12-14T02:23:01Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -8,11 +8,11 @@
    "team_id": 12,
    "abbrev": "CAR",
    "name": "Carolina Hurricanes",
-   "elo": 1610.0,
+   "elo": 1613.1,
    "rank": 1,
    "percentile": 1.0,
-   "elo_7d_change": -0.6,
-   "win_prob_vs_average": 0.6629
+   "elo_7d_change": 2.6,
+   "win_prob_vs_average": 0.6669
   },
   {
    "team_id": 21,
@@ -138,11 +138,11 @@
    "team_id": 6,
    "abbrev": "BOS",
    "name": "Boston Bruins",
-   "elo": 1514.3,
+   "elo": 1511.1,
    "rank": 14,
    "percentile": 0.5806,
-   "elo_7d_change": 3.1,
-   "win_prob_vs_average": 0.5313
+   "elo_7d_change": -0.1,
+   "win_prob_vs_average": 0.5268
   },
   {
    "team_id": 19,
@@ -175,34 +175,34 @@
    "win_prob_vs_average": 0.5003
   },
   {
+   "team_id": 3,
+   "abbrev": "NYR",
+   "name": "New York Rangers",
+   "elo": 1486.4,
+   "rank": 18,
+   "percentile": 0.4516,
+   "elo_7d_change": -4.9,
+   "win_prob_vs_average": 0.4912
+  },
+  {
    "team_id": 52,
    "abbrev": "WPG",
    "name": "Winnipeg Jets",
    "elo": 1485.0,
-   "rank": 18,
-   "percentile": 0.4516,
-   "elo_7d_change": 0.7,
-   "win_prob_vs_average": 0.4892
-  },
-  {
-   "team_id": 3,
-   "abbrev": "NYR",
-   "name": "New York Rangers",
-   "elo": 1484.1,
    "rank": 19,
    "percentile": 0.4194,
-   "elo_7d_change": -7.1,
-   "win_prob_vs_average": 0.4879
+   "elo_7d_change": 0.7,
+   "win_prob_vs_average": 0.4892
   },
   {
    "team_id": 29,
    "abbrev": "CBJ",
    "name": "Columbus Blue Jackets",
-   "elo": 1475.2,
+   "elo": 1472.9,
    "rank": 20,
    "percentile": 0.3871,
-   "elo_7d_change": 3.2,
-   "win_prob_vs_average": 0.4751
+   "elo_7d_change": 0.9,
+   "win_prob_vs_average": 0.4719
   },
   {
    "team_id": 26,
