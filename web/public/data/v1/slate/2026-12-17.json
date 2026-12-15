@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-14T02:23:01Z",
+ "generated_at": "2026-12-15T08:25:06Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-17",
  "games": [
@@ -156,17 +156,17 @@
     "away_decimal_fair": 2.659,
     "exp_goals_home": 3.423,
     "exp_goals_away": 2.767,
-    "exp_total": 6.4,
+    "exp_total": 6.401,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4931,
+    "fair_line_p_over": 0.4932,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5945
+      "p_over": 0.5946
      },
      {
       "line": 6.5,
-      "p_over": 0.4931
+      "p_over": 0.4932
      }
     ]
    },
@@ -238,7 +238,7 @@
     "away_ml_fair": 190,
     "home_decimal_fair": 1.527,
     "away_decimal_fair": 2.896,
-    "exp_goals_home": 3.676,
+    "exp_goals_home": 3.677,
     "exp_goals_away": 2.779,
     "exp_total": 6.655,
     "fair_total_line": 6.5,
@@ -263,8 +263,8 @@
    "venue": "Rogers Place",
    "home": {
     "abbrev": "EDM",
-    "elo": 1541.4,
-    "rest_days": 7,
+    "elo": 1536.0,
+    "rest_days": 3,
     "b2b": false
    },
    "away": {
@@ -274,25 +274,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5452,
-    "away_win_prob": 0.4548,
-    "home_ml_fair": -120,
-    "away_ml_fair": 120,
-    "home_decimal_fair": 1.834,
-    "away_decimal_fair": 2.199,
-    "exp_goals_home": 3.094,
-    "exp_goals_away": 2.728,
-    "exp_total": 6.044,
+    "home_win_prob": 0.5375,
+    "away_win_prob": 0.4625,
+    "home_ml_fair": -116,
+    "away_ml_fair": 116,
+    "home_decimal_fair": 1.86,
+    "away_decimal_fair": 2.162,
+    "exp_goals_home": 3.059,
+    "exp_goals_away": 2.745,
+    "exp_total": 6.027,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5314,
+    "fair_line_p_over": 0.5284,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5314
+      "p_over": 0.5284
      },
      {
       "line": 6.5,
-      "p_over": 0.4313
+      "p_over": 0.4285
      }
     ]
    },
@@ -305,8 +305,8 @@
    "venue": "Delta Center",
    "home": {
     "abbrev": "UTA",
-    "elo": 1495.0,
-    "rest_days": 5,
+    "elo": 1496.9,
+    "rest_days": 3,
     "b2b": false
    },
    "away": {
@@ -316,25 +316,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.3691,
-    "away_win_prob": 0.6309,
-    "home_ml_fair": 171,
-    "away_ml_fair": -171,
-    "home_decimal_fair": 2.709,
-    "away_decimal_fair": 1.585,
-    "exp_goals_home": 2.891,
-    "exp_goals_away": 3.473,
-    "exp_total": 6.572,
+    "home_win_prob": 0.3716,
+    "away_win_prob": 0.6284,
+    "home_ml_fair": 169,
+    "away_ml_fair": -169,
+    "home_decimal_fair": 2.691,
+    "away_decimal_fair": 1.591,
+    "exp_goals_home": 2.873,
+    "exp_goals_away": 3.451,
+    "exp_total": 6.533,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5227,
+    "fair_line_p_over": 0.5161,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6227
+      "p_over": 0.6163
      },
      {
       "line": 6.5,
-      "p_over": 0.5227
+      "p_over": 0.5161
      }
     ]
    },
