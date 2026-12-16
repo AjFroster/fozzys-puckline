@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-15T08:25:06Z",
+ "generated_at": "2026-12-16T04:58:30Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-15",
  "games": [
   {
    "game_id": 2026020536,
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "TD Garden",
    "home": {
     "abbrev": "BOS",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 3,
+    "last_period": "OT",
+    "total_goals": 7,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020537,
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "KeyBank Center",
    "home": {
     "abbrev": "BUF",
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 3,
+    "last_period": "OT",
+    "total_goals": 7,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020539,
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Prudential Center",
    "home": {
     "abbrev": "NJD",
@@ -114,26 +126,32 @@
     "away_decimal_fair": 2.595,
     "exp_goals_home": 3.464,
     "exp_goals_away": 2.82,
-    "exp_total": 6.491,
+    "exp_total": 6.492,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5088,
+    "fair_line_p_over": 0.509,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6097
+      "p_over": 0.6099
      },
      {
       "line": 6.5,
-      "p_over": 0.5088
+      "p_over": 0.509
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 3,
+    "last_period": "REG",
+    "total_goals": 5,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020540,
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "PPG Paints Arena",
    "home": {
     "abbrev": "PIT",
@@ -155,7 +173,7 @@
     "home_decimal_fair": 2.24,
     "away_decimal_fair": 1.806,
     "exp_goals_home": 2.949,
-    "exp_goals_away": 2.987,
+    "exp_goals_away": 2.988,
     "exp_total": 6.157,
     "fair_total_line": 6.5,
     "fair_line_p_over": 0.4517,
@@ -170,12 +188,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 6,
+    "away_score": 2,
+    "last_period": "REG",
+    "total_goals": 8,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020541,
    "start_utc": "2026-12-16T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Nationwide Arena",
    "home": {
     "abbrev": "CBJ",
@@ -212,12 +236,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 8,
+    "last_period": "REG",
+    "total_goals": 10,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020538,
    "start_utc": "2026-12-16T00:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Little Caesars Arena",
    "home": {
     "abbrev": "DET",
@@ -254,12 +284,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 0,
+    "last_period": "REG",
+    "total_goals": 3,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020542,
    "start_utc": "2026-12-16T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Enterprise Center",
    "home": {
     "abbrev": "STL",
@@ -296,12 +332,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 1,
+    "away_score": 2,
+    "last_period": "SO",
+    "total_goals": 3,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020543,
    "start_utc": "2026-12-16T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Bridgestone Arena",
    "home": {
     "abbrev": "NSH",
@@ -338,12 +380,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 8,
+    "last_period": "REG",
+    "total_goals": 10,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020544,
    "start_utc": "2026-12-16T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Grand Casino Arena",
    "home": {
     "abbrev": "MIN",
@@ -366,26 +414,32 @@
     "away_decimal_fair": 3.133,
     "exp_goals_home": 3.521,
     "exp_goals_away": 2.619,
-    "exp_total": 6.347,
+    "exp_total": 6.346,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4829,
+    "fair_line_p_over": 0.4827,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5863
+      "p_over": 0.5862
      },
      {
       "line": 6.5,
-      "p_over": 0.4829
+      "p_over": 0.4827
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 2,
+    "last_period": "OT",
+    "total_goals": 5,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020545,
    "start_utc": "2026-12-16T02:00:00Z",
-   "state": "FUT",
+   "state": "FINAL",
    "venue": "Delta Center",
    "home": {
     "abbrev": "UTA",
@@ -422,12 +476,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 3,
+    "last_period": "OT",
+    "total_goals": 5,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020546,
    "start_utc": "2026-12-16T02:30:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "venue": "American Airlines Center",
    "home": {
     "abbrev": "DAL",

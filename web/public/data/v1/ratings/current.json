@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-15T08:25:06Z",
+ "generated_at": "2026-12-16T04:58:30Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -8,11 +8,11 @@
    "team_id": 12,
    "abbrev": "CAR",
    "name": "Carolina Hurricanes",
-   "elo": 1613.1,
+   "elo": 1618.1,
    "rank": 1,
    "percentile": 1.0,
-   "elo_7d_change": 2.6,
-   "win_prob_vs_average": 0.6669
+   "elo_7d_change": 7.6,
+   "win_prob_vs_average": 0.6733
   },
   {
    "team_id": 21,
@@ -28,21 +28,21 @@
    "team_id": 30,
    "abbrev": "MIN",
    "name": "Minnesota Wild",
-   "elo": 1562.8,
+   "elo": 1562.7,
    "rank": 3,
    "percentile": 0.9355,
-   "elo_7d_change": -3.8,
-   "win_prob_vs_average": 0.5999
+   "elo_7d_change": -3.9,
+   "win_prob_vs_average": 0.5997
   },
   {
    "team_id": 1,
    "abbrev": "NJD",
    "name": "New Jersey Devils",
-   "elo": 1542.4,
+   "elo": 1538.9,
    "rank": 4,
    "percentile": 0.9032,
-   "elo_7d_change": 4.5,
-   "win_prob_vs_average": 0.5714
+   "elo_7d_change": 0.9,
+   "win_prob_vs_average": 0.5664
   },
   {
    "team_id": 22,
@@ -95,34 +95,34 @@
    "win_prob_vs_average": 0.5532
   },
   {
-   "team_id": 14,
-   "abbrev": "TBL",
-   "name": "Tampa Bay Lightning",
-   "elo": 1527.4,
-   "rank": 10,
-   "percentile": 0.7097,
-   "elo_7d_change": -9.2,
-   "win_prob_vs_average": 0.55
-  },
-  {
    "team_id": 13,
    "abbrev": "FLA",
    "name": "Florida Panthers",
-   "elo": 1520.9,
+   "elo": 1520.4,
+   "rank": 10,
+   "percentile": 0.7097,
+   "elo_7d_change": 1.7,
+   "win_prob_vs_average": 0.54
+  },
+  {
+   "team_id": 14,
+   "abbrev": "TBL",
+   "name": "Tampa Bay Lightning",
+   "elo": 1520.1,
    "rank": 11,
    "percentile": 0.6774,
-   "elo_7d_change": 2.2,
-   "win_prob_vs_average": 0.5408
+   "elo_7d_change": -16.4,
+   "win_prob_vs_average": 0.5397
   },
   {
    "team_id": 7,
    "abbrev": "BUF",
    "name": "Buffalo Sabres",
-   "elo": 1519.9,
+   "elo": 1520.0,
    "rank": 12,
    "percentile": 0.6452,
-   "elo_7d_change": -3.3,
-   "win_prob_vs_average": 0.5394
+   "elo_7d_change": -3.2,
+   "win_prob_vs_average": 0.5395
   },
   {
    "team_id": 15,
@@ -138,91 +138,91 @@
    "team_id": 6,
    "abbrev": "BOS",
    "name": "Boston Bruins",
-   "elo": 1511.1,
+   "elo": 1511.6,
    "rank": 14,
    "percentile": 0.5806,
-   "elo_7d_change": -0.1,
-   "win_prob_vs_average": 0.5268
+   "elo_7d_change": 0.4,
+   "win_prob_vs_average": 0.5275
   },
   {
    "team_id": 19,
    "abbrev": "STL",
    "name": "St. Louis Blues",
-   "elo": 1503.8,
+   "elo": 1502.6,
    "rank": 15,
    "percentile": 0.5484,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.5163
+   "elo_7d_change": -1.2,
+   "win_prob_vs_average": 0.5145
   },
   {
    "team_id": 53,
    "abbrev": "UTA",
    "name": "Utah Hockey Club",
-   "elo": 1496.9,
+   "elo": 1495.7,
    "rank": 16,
    "percentile": 0.5161,
-   "elo_7d_change": 8.1,
-   "win_prob_vs_average": 0.5063
-  },
-  {
-   "team_id": 18,
-   "abbrev": "NSH",
-   "name": "Nashville Predators",
-   "elo": 1492.7,
-   "rank": 17,
-   "percentile": 0.4839,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.5003
+   "elo_7d_change": 7.0,
+   "win_prob_vs_average": 0.5046
   },
   {
    "team_id": 3,
    "abbrev": "NYR",
    "name": "New York Rangers",
-   "elo": 1486.4,
-   "rank": 18,
-   "percentile": 0.4516,
-   "elo_7d_change": 3.1,
-   "win_prob_vs_average": 0.4912
+   "elo": 1489.9,
+   "rank": 17,
+   "percentile": 0.4839,
+   "elo_7d_change": 6.6,
+   "win_prob_vs_average": 0.4963
   },
   {
    "team_id": 52,
    "abbrev": "WPG",
    "name": "Winnipeg Jets",
-   "elo": 1485.0,
+   "elo": 1486.2,
+   "rank": 18,
+   "percentile": 0.4516,
+   "elo_7d_change": 1.9,
+   "win_prob_vs_average": 0.4909
+  },
+  {
+   "team_id": 18,
+   "abbrev": "NSH",
+   "name": "Nashville Predators",
+   "elo": 1483.0,
    "rank": 19,
    "percentile": 0.4194,
-   "elo_7d_change": 0.7,
-   "win_prob_vs_average": 0.4892
-  },
-  {
-   "team_id": 29,
-   "abbrev": "CBJ",
-   "name": "Columbus Blue Jackets",
-   "elo": 1472.9,
-   "rank": 20,
-   "percentile": 0.3871,
-   "elo_7d_change": -0.7,
-   "win_prob_vs_average": 0.4719
-  },
-  {
-   "team_id": 26,
-   "abbrev": "LAK",
-   "name": "Los Angeles Kings",
-   "elo": 1469.3,
-   "rank": 21,
-   "percentile": 0.3548,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.4667
+   "elo_7d_change": -9.6,
+   "win_prob_vs_average": 0.4864
   },
   {
    "team_id": 5,
    "abbrev": "PIT",
    "name": "Pittsburgh Penguins",
-   "elo": 1464.9,
+   "elo": 1472.2,
+   "rank": 20,
+   "percentile": 0.3871,
+   "elo_7d_change": 5.6,
+   "win_prob_vs_average": 0.4708
+  },
+  {
+   "team_id": 29,
+   "abbrev": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "elo": 1467.9,
+   "rank": 21,
+   "percentile": 0.3548,
+   "elo_7d_change": -5.7,
+   "win_prob_vs_average": 0.4647
+  },
+  {
+   "team_id": 26,
+   "abbrev": "LAK",
+   "name": "Los Angeles Kings",
+   "elo": 1464.0,
    "rank": 22,
    "percentile": 0.3226,
-   "elo_7d_change": -1.7,
-   "win_prob_vs_average": 0.4604
+   "elo_7d_change": -5.4,
+   "win_prob_vs_average": 0.459
   },
   {
    "team_id": 4,
@@ -238,61 +238,61 @@
    "team_id": 2,
    "abbrev": "NYI",
    "name": "New York Islanders",
-   "elo": 1460.4,
+   "elo": 1461.6,
    "rank": 24,
    "percentile": 0.2581,
-   "elo_7d_change": -2.8,
-   "win_prob_vs_average": 0.454
-  },
-  {
-   "team_id": 10,
-   "abbrev": "TOR",
-   "name": "Toronto Maple Leafs",
-   "elo": 1456.3,
-   "rank": 25,
-   "percentile": 0.2258,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.4481
+   "elo_7d_change": -1.6,
+   "win_prob_vs_average": 0.4556
   },
   {
    "team_id": 17,
    "abbrev": "DET",
    "name": "Detroit Red Wings",
-   "elo": 1454.8,
+   "elo": 1460.1,
+   "rank": 25,
+   "percentile": 0.2258,
+   "elo_7d_change": 4.5,
+   "win_prob_vs_average": 0.4536
+  },
+  {
+   "team_id": 55,
+   "abbrev": "SEA",
+   "name": "Seattle Kraken",
+   "elo": 1457.8,
    "rank": 26,
    "percentile": 0.1935,
-   "elo_7d_change": -0.8,
-   "win_prob_vs_average": 0.4459
+   "elo_7d_change": 9.6,
+   "win_prob_vs_average": 0.4502
+  },
+  {
+   "team_id": 10,
+   "abbrev": "TOR",
+   "name": "Toronto Maple Leafs",
+   "elo": 1456.4,
+   "rank": 27,
+   "percentile": 0.1613,
+   "elo_7d_change": 0.2,
+   "win_prob_vs_average": 0.4483
   },
   {
    "team_id": 24,
    "abbrev": "ANA",
    "name": "Anaheim Ducks",
    "elo": 1451.3,
-   "rank": 27,
-   "percentile": 0.1613,
-   "elo_7d_change": 1.5,
-   "win_prob_vs_average": 0.4411
-  },
-  {
-   "team_id": 55,
-   "abbrev": "SEA",
-   "name": "Seattle Kraken",
-   "elo": 1448.1,
    "rank": 28,
    "percentile": 0.129,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.4365
+   "elo_7d_change": 1.5,
+   "win_prob_vs_average": 0.4411
   },
   {
    "team_id": 20,
    "abbrev": "CGY",
    "name": "Calgary Flames",
-   "elo": 1429.3,
+   "elo": 1429.1,
    "rank": 29,
    "percentile": 0.0968,
-   "elo_7d_change": -1.7,
-   "win_prob_vs_average": 0.41
+   "elo_7d_change": -1.8,
+   "win_prob_vs_average": 0.4098
   },
   {
    "team_id": 28,
