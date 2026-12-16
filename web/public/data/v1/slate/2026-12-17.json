@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-16T04:58:30Z",
+ "generated_at": "2026-12-16T20:12:30Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-17",
  "games": [
@@ -137,8 +137,8 @@
    "venue": "Capital One Arena",
    "home": {
     "abbrev": "WSH",
-    "elo": 1517.8,
-    "rest_days": 10,
+    "elo": 1522.8,
+    "rest_days": 2,
     "b2b": false
    },
    "away": {
@@ -148,25 +148,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6167,
-    "away_win_prob": 0.3833,
-    "home_ml_fair": -161,
-    "away_ml_fair": 161,
-    "home_decimal_fair": 1.621,
-    "away_decimal_fair": 2.609,
-    "exp_goals_home": 3.371,
-    "exp_goals_away": 2.773,
-    "exp_total": 6.356,
+    "home_win_prob": 0.6235,
+    "away_win_prob": 0.3765,
+    "home_ml_fair": -166,
+    "away_ml_fair": 166,
+    "home_decimal_fair": 1.604,
+    "away_decimal_fair": 2.656,
+    "exp_goals_home": 3.363,
+    "exp_goals_away": 2.743,
+    "exp_total": 6.318,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4856,
+    "fair_line_p_over": 0.479,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5868
+      "p_over": 0.5805
      },
      {
       "line": 6.5,
-      "p_over": 0.4856
+      "p_over": 0.479
      }
     ]
    },
@@ -269,30 +269,30 @@
    },
    "away": {
     "abbrev": "DAL",
-    "elo": 1534.9,
-    "rest_days": 12,
+    "elo": 1529.9,
+    "rest_days": 2,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5375,
-    "away_win_prob": 0.4625,
-    "home_ml_fair": -116,
-    "away_ml_fair": 116,
-    "home_decimal_fair": 1.86,
-    "away_decimal_fair": 2.162,
-    "exp_goals_home": 3.059,
-    "exp_goals_away": 2.745,
-    "exp_total": 6.027,
+    "home_win_prob": 0.5447,
+    "away_win_prob": 0.4553,
+    "home_ml_fair": -120,
+    "away_ml_fair": 120,
+    "home_decimal_fair": 1.836,
+    "away_decimal_fair": 2.196,
+    "exp_goals_home": 3.066,
+    "exp_goals_away": 2.718,
+    "exp_total": 6.007,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5284,
+    "fair_line_p_over": 0.5247,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5284
+      "p_over": 0.5247
      },
      {
       "line": 6.5,
-      "p_over": 0.4285
+      "p_over": 0.4247
      }
     ]
    },

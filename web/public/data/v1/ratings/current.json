@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-16T04:58:30Z",
+ "generated_at": "2026-12-16T20:12:30Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -55,22 +55,12 @@
    "win_prob_vs_average": 0.5623
   },
   {
-   "team_id": 25,
-   "abbrev": "DAL",
-   "name": "Dallas Stars",
-   "elo": 1534.9,
-   "rank": 6,
-   "percentile": 0.8387,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.5607
-  },
-  {
    "team_id": 54,
    "abbrev": "VGK",
    "name": "Vegas Golden Knights",
    "elo": 1532.0,
-   "rank": 7,
-   "percentile": 0.8065,
+   "rank": 6,
+   "percentile": 0.8387,
    "elo_7d_change": -5.3,
    "win_prob_vs_average": 0.5566
   },
@@ -79,10 +69,20 @@
    "abbrev": "OTT",
    "name": "Ottawa Senators",
    "elo": 1531.2,
-   "rank": 8,
-   "percentile": 0.7742,
+   "rank": 7,
+   "percentile": 0.8065,
    "elo_7d_change": 4.1,
    "win_prob_vs_average": 0.5554
+  },
+  {
+   "team_id": 25,
+   "abbrev": "DAL",
+   "name": "Dallas Stars",
+   "elo": 1529.9,
+   "rank": 8,
+   "percentile": 0.7742,
+   "elo_7d_change": -5.0,
+   "win_prob_vs_average": 0.5536
   },
   {
    "team_id": 8,
@@ -95,12 +95,22 @@
    "win_prob_vs_average": 0.5532
   },
   {
+   "team_id": 15,
+   "abbrev": "WSH",
+   "name": "Washington Capitals",
+   "elo": 1522.8,
+   "rank": 10,
+   "percentile": 0.7097,
+   "elo_7d_change": 5.0,
+   "win_prob_vs_average": 0.5435
+  },
+  {
    "team_id": 13,
    "abbrev": "FLA",
    "name": "Florida Panthers",
    "elo": 1520.4,
-   "rank": 10,
-   "percentile": 0.7097,
+   "rank": 11,
+   "percentile": 0.6774,
    "elo_7d_change": 1.7,
    "win_prob_vs_average": 0.54
   },
@@ -109,8 +119,8 @@
    "abbrev": "TBL",
    "name": "Tampa Bay Lightning",
    "elo": 1520.1,
-   "rank": 11,
-   "percentile": 0.6774,
+   "rank": 12,
+   "percentile": 0.6452,
    "elo_7d_change": -16.4,
    "win_prob_vs_average": 0.5397
   },
@@ -119,20 +129,10 @@
    "abbrev": "BUF",
    "name": "Buffalo Sabres",
    "elo": 1520.0,
-   "rank": 12,
-   "percentile": 0.6452,
-   "elo_7d_change": -3.2,
-   "win_prob_vs_average": 0.5395
-  },
-  {
-   "team_id": 15,
-   "abbrev": "WSH",
-   "name": "Washington Capitals",
-   "elo": 1517.8,
    "rank": 13,
    "percentile": 0.6129,
-   "elo_7d_change": 0.0,
-   "win_prob_vs_average": 0.5363
+   "elo_7d_change": -3.2,
+   "win_prob_vs_average": 0.5395
   },
   {
    "team_id": 6,
