@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-16T20:12:30Z",
+ "generated_at": "2026-12-17T17:08:48Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-20",
  "games": [
@@ -59,30 +59,30 @@
    },
    "away": {
     "abbrev": "PHI",
-    "elo": 1463.7,
-    "rest_days": 6,
+    "elo": 1467.8,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6034,
-    "away_win_prob": 0.3966,
-    "home_ml_fair": -152,
-    "away_ml_fair": 152,
-    "home_decimal_fair": 1.657,
-    "away_decimal_fair": 2.521,
-    "exp_goals_home": 3.184,
-    "exp_goals_away": 2.634,
-    "exp_total": 6.037,
+    "home_win_prob": 0.5977,
+    "away_win_prob": 0.4023,
+    "home_ml_fair": -149,
+    "away_ml_fair": 149,
+    "home_decimal_fair": 1.673,
+    "away_decimal_fair": 2.486,
+    "exp_goals_home": 3.168,
+    "exp_goals_away": 2.653,
+    "exp_total": 6.041,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5307,
+    "fair_line_p_over": 0.5312,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5307
+      "p_over": 0.5312
      },
      {
       "line": 6.5,
-      "p_over": 0.4297
+      "p_over": 0.4304
      }
     ]
    },
@@ -156,17 +156,17 @@
     "away_decimal_fair": 1.898,
     "exp_goals_home": 2.814,
     "exp_goals_away": 2.8,
-    "exp_total": 5.843,
+    "exp_total": 5.842,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.4943,
+    "fair_line_p_over": 0.4941,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.4943
+      "p_over": 0.4941
      },
      {
       "line": 6.5,
-      "p_over": 0.396
+      "p_over": 0.3959
      }
     ]
    },
@@ -240,17 +240,17 @@
     "away_decimal_fair": 2.593,
     "exp_goals_home": 3.471,
     "exp_goals_away": 2.783,
-    "exp_total": 6.462,
+    "exp_total": 6.461,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5037,
+    "fair_line_p_over": 0.5035,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.605
+      "p_over": 0.6048
      },
      {
       "line": 6.5,
-      "p_over": 0.5037
+      "p_over": 0.5035
      }
     ]
    },
@@ -263,36 +263,36 @@
    "venue": "UBS Arena",
    "home": {
     "abbrev": "NYI",
-    "elo": 1461.6,
-    "rest_days": 5,
+    "elo": 1459.4,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
     "abbrev": "NYR",
-    "elo": 1489.9,
-    "rest_days": 5,
+    "elo": 1485.8,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4952,
-    "away_win_prob": 0.5048,
-    "home_ml_fair": 102,
-    "away_ml_fair": -102,
-    "home_decimal_fair": 2.019,
-    "away_decimal_fair": 1.981,
-    "exp_goals_home": 2.869,
-    "exp_goals_away": 2.776,
-    "exp_total": 5.871,
+    "home_win_prob": 0.4979,
+    "away_win_prob": 0.5021,
+    "home_ml_fair": 101,
+    "away_ml_fair": -101,
+    "home_decimal_fair": 2.008,
+    "away_decimal_fair": 1.992,
+    "exp_goals_home": 2.89,
+    "exp_goals_away": 2.793,
+    "exp_total": 5.91,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.4996,
+    "fair_line_p_over": 0.5066,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.4996
+      "p_over": 0.5066
      },
      {
       "line": 6.5,
-      "p_over": 0.401
+      "p_over": 0.4078
      }
     ]
    },
@@ -311,30 +311,30 @@
    },
    "away": {
     "abbrev": "ANA",
-    "elo": 1451.3,
-    "rest_days": 8,
+    "elo": 1454.0,
+    "rest_days": 4,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6528,
-    "away_win_prob": 0.3472,
-    "home_ml_fair": -188,
-    "away_ml_fair": 188,
-    "home_decimal_fair": 1.532,
-    "away_decimal_fair": 2.88,
-    "exp_goals_home": 3.717,
-    "exp_goals_away": 3.023,
-    "exp_total": 6.939,
+    "home_win_prob": 0.6494,
+    "away_win_prob": 0.3506,
+    "home_ml_fair": -185,
+    "away_ml_fair": 185,
+    "home_decimal_fair": 1.54,
+    "away_decimal_fair": 2.852,
+    "exp_goals_home": 3.689,
+    "exp_goals_away": 3.031,
+    "exp_total": 6.92,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.583,
+    "fair_line_p_over": 0.5801,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6799
+      "p_over": 0.677
      },
      {
       "line": 6.5,
-      "p_over": 0.583
+      "p_over": 0.5801
      }
     ]
    },
@@ -347,8 +347,8 @@
    "venue": "Ball Arena",
    "home": {
     "abbrev": "COL",
-    "elo": 1586.7,
-    "rest_days": 6,
+    "elo": 1588.9,
+    "rest_days": 4,
     "b2b": false
    },
    "away": {
@@ -358,25 +358,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.7081,
-    "away_win_prob": 0.2919,
-    "home_ml_fair": -243,
-    "away_ml_fair": 243,
-    "home_decimal_fair": 1.412,
-    "away_decimal_fair": 3.425,
-    "exp_goals_home": 3.685,
-    "exp_goals_away": 2.608,
-    "exp_total": 6.493,
+    "home_win_prob": 0.7107,
+    "away_win_prob": 0.2893,
+    "home_ml_fair": -246,
+    "away_ml_fair": 246,
+    "home_decimal_fair": 1.407,
+    "away_decimal_fair": 3.456,
+    "exp_goals_home": 3.71,
+    "exp_goals_away": 2.616,
+    "exp_total": 6.523,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5073,
+    "fair_line_p_over": 0.5124,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6115
+      "p_over": 0.6165
      },
      {
       "line": 6.5,
-      "p_over": 0.5073
+      "p_over": 0.5124
      }
     ]
    },

@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-16T20:12:30Z",
+ "generated_at": "2026-12-17T17:08:48Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "teams": [
@@ -18,11 +18,11 @@
    "team_id": 21,
    "abbrev": "COL",
    "name": "Colorado Avalanche",
-   "elo": 1586.7,
+   "elo": 1588.9,
    "rank": 2,
    "percentile": 0.9677,
-   "elo_7d_change": -1.8,
-   "win_prob_vs_average": 0.6323
+   "elo_7d_change": 0.3,
+   "win_prob_vs_average": 0.6353
   },
   {
    "team_id": 30,
@@ -55,24 +55,24 @@
    "win_prob_vs_average": 0.5623
   },
   {
-   "team_id": 54,
-   "abbrev": "VGK",
-   "name": "Vegas Golden Knights",
-   "elo": 1532.0,
-   "rank": 6,
-   "percentile": 0.8387,
-   "elo_7d_change": -5.3,
-   "win_prob_vs_average": 0.5566
-  },
-  {
    "team_id": 9,
    "abbrev": "OTT",
    "name": "Ottawa Senators",
    "elo": 1531.2,
-   "rank": 7,
-   "percentile": 0.8065,
+   "rank": 6,
+   "percentile": 0.8387,
    "elo_7d_change": 4.1,
    "win_prob_vs_average": 0.5554
+  },
+  {
+   "team_id": 54,
+   "abbrev": "VGK",
+   "name": "Vegas Golden Knights",
+   "elo": 1530.0,
+   "rank": 7,
+   "percentile": 0.8065,
+   "elo_7d_change": -7.3,
+   "win_prob_vs_average": 0.5537
   },
   {
    "team_id": 25,
@@ -165,24 +165,24 @@
    "win_prob_vs_average": 0.5046
   },
   {
-   "team_id": 3,
-   "abbrev": "NYR",
-   "name": "New York Rangers",
-   "elo": 1489.9,
-   "rank": 17,
-   "percentile": 0.4839,
-   "elo_7d_change": 6.6,
-   "win_prob_vs_average": 0.4963
-  },
-  {
    "team_id": 52,
    "abbrev": "WPG",
    "name": "Winnipeg Jets",
    "elo": 1486.2,
-   "rank": 18,
-   "percentile": 0.4516,
+   "rank": 17,
+   "percentile": 0.4839,
    "elo_7d_change": 1.9,
    "win_prob_vs_average": 0.4909
+  },
+  {
+   "team_id": 3,
+   "abbrev": "NYR",
+   "name": "New York Rangers",
+   "elo": 1485.8,
+   "rank": 18,
+   "percentile": 0.4516,
+   "elo_7d_change": 2.5,
+   "win_prob_vs_average": 0.4904
   },
   {
    "team_id": 18,
@@ -215,44 +215,44 @@
    "win_prob_vs_average": 0.4647
   },
   {
+   "team_id": 4,
+   "abbrev": "PHI",
+   "name": "Philadelphia Flyers",
+   "elo": 1467.8,
+   "rank": 22,
+   "percentile": 0.3226,
+   "elo_7d_change": 10.2,
+   "win_prob_vs_average": 0.4646
+  },
+  {
    "team_id": 26,
    "abbrev": "LAK",
    "name": "Los Angeles Kings",
    "elo": 1464.0,
-   "rank": 22,
-   "percentile": 0.3226,
-   "elo_7d_change": -5.4,
-   "win_prob_vs_average": 0.459
-  },
-  {
-   "team_id": 4,
-   "abbrev": "PHI",
-   "name": "Philadelphia Flyers",
-   "elo": 1463.7,
    "rank": 23,
    "percentile": 0.2903,
-   "elo_7d_change": 6.1,
-   "win_prob_vs_average": 0.4587
-  },
-  {
-   "team_id": 2,
-   "abbrev": "NYI",
-   "name": "New York Islanders",
-   "elo": 1461.6,
-   "rank": 24,
-   "percentile": 0.2581,
-   "elo_7d_change": -1.6,
-   "win_prob_vs_average": 0.4556
+   "elo_7d_change": -5.4,
+   "win_prob_vs_average": 0.459
   },
   {
    "team_id": 17,
    "abbrev": "DET",
    "name": "Detroit Red Wings",
    "elo": 1460.1,
-   "rank": 25,
-   "percentile": 0.2258,
+   "rank": 24,
+   "percentile": 0.2581,
    "elo_7d_change": 4.5,
    "win_prob_vs_average": 0.4536
+  },
+  {
+   "team_id": 2,
+   "abbrev": "NYI",
+   "name": "New York Islanders",
+   "elo": 1459.4,
+   "rank": 25,
+   "percentile": 0.2258,
+   "elo_7d_change": -3.8,
+   "win_prob_vs_average": 0.4525
   },
   {
    "team_id": 55,
@@ -278,11 +278,11 @@
    "team_id": 24,
    "abbrev": "ANA",
    "name": "Anaheim Ducks",
-   "elo": 1451.3,
+   "elo": 1454.0,
    "rank": 28,
    "percentile": 0.129,
-   "elo_7d_change": 1.5,
-   "win_prob_vs_average": 0.4411
+   "elo_7d_change": 4.2,
+   "win_prob_vs_average": 0.4448
   },
   {
    "team_id": 20,
@@ -298,11 +298,11 @@
    "team_id": 28,
    "abbrev": "SJS",
    "name": "San Jose Sharks",
-   "elo": 1418.1,
+   "elo": 1420.1,
    "rank": 30,
    "percentile": 0.0645,
-   "elo_7d_change": 3.9,
-   "win_prob_vs_average": 0.3945
+   "elo_7d_change": 5.9,
+   "win_prob_vs_average": 0.3973
   },
   {
    "team_id": 16,
@@ -318,11 +318,11 @@
    "team_id": 23,
    "abbrev": "VAN",
    "name": "Vancouver Canucks",
-   "elo": 1342.0,
+   "elo": 1339.4,
    "rank": 32,
    "percentile": 0.0,
-   "elo_7d_change": -3.9,
-   "win_prob_vs_average": 0.2961
+   "elo_7d_change": -6.5,
+   "win_prob_vs_average": 0.293
   }
  ]
 }

@@ -1,24 +1,24 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-16T20:12:30Z",
+ "generated_at": "2026-12-17T17:08:48Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "season": 20262027,
  "complete": false,
- "through": "2026-12-15",
+ "through": "2026-12-16",
  "rolling_window": 100,
  "summary": {
-  "date": "2026-12-15",
-  "games_today": 11,
-  "correct_today": 5,
-  "games": 504,
-  "correct": 292,
-  "accuracy": 0.5794,
-  "log_loss": 0.6632,
-  "baseline_log_loss": 0.69286,
-  "brier": 0.23544,
-  "over_under_hit_rate": 0.5218,
-  "rolling_accuracy": 0.61,
-  "rolling_log_loss": 0.64655
+  "date": "2026-12-16",
+  "games_today": 4,
+  "correct_today": 3,
+  "games": 508,
+  "correct": 295,
+  "accuracy": 0.5807,
+  "log_loss": 0.66288,
+  "baseline_log_loss": 0.69277,
+  "brier": 0.23529,
+  "over_under_hit_rate": 0.5236,
+  "rolling_accuracy": 0.64,
+  "rolling_log_loss": 0.63598
  },
  "points": [
   {
@@ -1028,6 +1028,20 @@
    "over_under_hit_rate": 0.5218,
    "rolling_accuracy": 0.61,
    "rolling_log_loss": 0.64655
+  },
+  {
+   "date": "2026-12-16",
+   "games_today": 4,
+   "correct_today": 3,
+   "games": 508,
+   "correct": 295,
+   "accuracy": 0.5807,
+   "log_loss": 0.66288,
+   "baseline_log_loss": 0.69277,
+   "brier": 0.23529,
+   "over_under_hit_rate": 0.5236,
+   "rolling_accuracy": 0.64,
+   "rolling_log_loss": 0.63598
   }
  ],
  "calibration": [
@@ -1058,29 +1072,29 @@
   {
    "lower": 0.5,
    "upper": 0.6,
-   "count": 204,
+   "count": 205,
    "mean_predicted": 0.5473,
-   "observed": 0.4951,
-   "z": 1.492
+   "observed": 0.4976,
+   "z": 1.424
   },
   {
    "lower": 0.6,
    "upper": 0.7,
-   "count": 122,
-   "mean_predicted": 0.6396,
-   "observed": 0.6557,
-   "z": 0.374
+   "count": 124,
+   "mean_predicted": 0.6404,
+   "observed": 0.6532,
+   "z": 0.3
   },
   {
    "lower": 0.7,
    "upper": 0.8,
-   "count": 16,
-   "mean_predicted": 0.742,
-   "observed": 0.8125,
-   "z": 0.722
+   "count": 17,
+   "mean_predicted": 0.7415,
+   "observed": 0.8235,
+   "z": 0.887
   }
  ],
- "worst_calibration_z": 1.492,
+ "worst_calibration_z": 1.424,
  "calibration_threshold": 2.394,
  "well_calibrated": true,
  "biggest_misses": [
@@ -1125,12 +1139,12 @@
    "score": "6-5 OT"
   },
   {
-   "date": "2026-10-20",
-   "game_id": 2026020141,
+   "date": "2026-12-16",
+   "game_id": 2026020550,
    "winner": "SJS",
-   "loser": "MTL",
-   "probability_given_to_winner": 0.3142,
-   "score": "4-3 OT"
+   "loser": "VGK",
+   "probability_given_to_winner": 0.3101,
+   "score": "4-3 SO"
   }
  ]
 }
