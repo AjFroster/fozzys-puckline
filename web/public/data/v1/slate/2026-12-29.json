@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-21T20:07:37Z",
+ "generated_at": "2026-12-22T17:53:59Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-29",
  "games": [
@@ -17,30 +17,30 @@
    },
    "away": {
     "abbrev": "CBJ",
-    "elo": 1469.1,
-    "rest_days": 10,
+    "elo": 1470.0,
+    "rest_days": 8,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6216,
-    "away_win_prob": 0.3784,
-    "home_ml_fair": -164,
-    "away_ml_fair": 164,
-    "home_decimal_fair": 1.609,
-    "away_decimal_fair": 2.643,
-    "exp_goals_home": 3.124,
-    "exp_goals_away": 2.563,
-    "exp_total": 5.908,
+    "home_win_prob": 0.6203,
+    "away_win_prob": 0.3797,
+    "home_ml_fair": -163,
+    "away_ml_fair": 163,
+    "home_decimal_fair": 1.612,
+    "away_decimal_fair": 2.634,
+    "exp_goals_home": 3.122,
+    "exp_goals_away": 2.568,
+    "exp_total": 5.912,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5071,
+    "fair_line_p_over": 0.5079,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5071
+      "p_over": 0.5079
      },
      {
       "line": 6.5,
-      "p_over": 0.4066
+      "p_over": 0.4074
      }
     ]
    },
@@ -70,7 +70,7 @@
     "away_ml_fair": 116,
     "home_decimal_fair": 1.858,
     "away_decimal_fair": 2.165,
-    "exp_goals_home": 3.033,
+    "exp_goals_home": 3.032,
     "exp_goals_away": 2.689,
     "exp_total": 5.945,
     "fair_total_line": 5.5,
@@ -114,17 +114,17 @@
     "away_decimal_fair": 2.344,
     "exp_goals_home": 3.024,
     "exp_goals_away": 2.803,
-    "exp_total": 6.051,
+    "exp_total": 6.05,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5325,
+    "fair_line_p_over": 0.5323,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5325
+      "p_over": 0.5323
      },
      {
       "line": 6.5,
-      "p_over": 0.4328
+      "p_over": 0.4326
      }
     ]
    },
@@ -185,30 +185,30 @@
    },
    "away": {
     "abbrev": "CAR",
-    "elo": 1615.5,
-    "rest_days": 11,
+    "elo": 1608.7,
+    "rest_days": 8,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.3353,
-    "away_win_prob": 0.6647,
-    "home_ml_fair": 198,
-    "away_ml_fair": -198,
-    "home_decimal_fair": 2.982,
-    "away_decimal_fair": 1.504,
-    "exp_goals_home": 2.708,
-    "exp_goals_away": 3.407,
-    "exp_total": 6.326,
+    "home_win_prob": 0.344,
+    "away_win_prob": 0.656,
+    "home_ml_fair": 191,
+    "away_ml_fair": -191,
+    "home_decimal_fair": 2.907,
+    "away_decimal_fair": 1.524,
+    "exp_goals_home": 2.734,
+    "exp_goals_away": 3.367,
+    "exp_total": 6.312,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.48,
+    "fair_line_p_over": 0.4779,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.582
+      "p_over": 0.5795
      },
      {
       "line": 6.5,
-      "p_over": 0.48
+      "p_over": 0.4779
      }
     ]
    },
@@ -227,30 +227,30 @@
    },
    "away": {
     "abbrev": "VGK",
-    "elo": 1528.3,
-    "rest_days": 11,
+    "elo": 1535.0,
+    "rest_days": 8,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.3608,
-    "away_win_prob": 0.6392,
-    "home_ml_fair": 177,
-    "away_ml_fair": -177,
-    "home_decimal_fair": 2.771,
-    "away_decimal_fair": 1.564,
-    "exp_goals_home": 2.694,
-    "exp_goals_away": 3.298,
-    "exp_total": 6.207,
+    "home_win_prob": 0.3519,
+    "away_win_prob": 0.6481,
+    "home_ml_fair": 184,
+    "away_ml_fair": -184,
+    "home_decimal_fair": 2.841,
+    "away_decimal_fair": 1.543,
+    "exp_goals_home": 2.668,
+    "exp_goals_away": 3.31,
+    "exp_total": 6.193,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4595,
+    "fair_line_p_over": 0.457,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5611
+      "p_over": 0.5588
      },
      {
       "line": 6.5,
-      "p_over": 0.4595
+      "p_over": 0.457
      }
     ]
    },
@@ -311,30 +311,30 @@
    },
    "away": {
     "abbrev": "STL",
-    "elo": 1513.7,
-    "rest_days": 10,
+    "elo": 1518.6,
+    "rest_days": 8,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6386,
-    "away_win_prob": 0.3614,
-    "home_ml_fair": -177,
-    "away_ml_fair": 177,
-    "home_decimal_fair": 1.566,
-    "away_decimal_fair": 2.767,
-    "exp_goals_home": 3.352,
-    "exp_goals_away": 2.679,
-    "exp_total": 6.245,
+    "home_win_prob": 0.632,
+    "away_win_prob": 0.368,
+    "home_ml_fair": -172,
+    "away_ml_fair": 172,
+    "home_decimal_fair": 1.582,
+    "away_decimal_fair": 2.717,
+    "exp_goals_home": 3.391,
+    "exp_goals_away": 2.732,
+    "exp_total": 6.334,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4659,
+    "fair_line_p_over": 0.4816,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5679
+      "p_over": 0.5833
      },
      {
       "line": 6.5,
-      "p_over": 0.4659
+      "p_over": 0.4816
      }
     ]
    },
@@ -347,8 +347,8 @@
    "venue": "Delta Center",
    "home": {
     "abbrev": "UTA",
-    "elo": 1499.1,
-    "rest_days": 10,
+    "elo": 1489.6,
+    "rest_days": 8,
     "b2b": false
    },
    "away": {
@@ -358,25 +358,25 @@
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4745,
-    "away_win_prob": 0.5255,
-    "home_ml_fair": 111,
-    "away_ml_fair": -111,
-    "home_decimal_fair": 2.108,
-    "away_decimal_fair": 1.903,
-    "exp_goals_home": 3.101,
-    "exp_goals_away": 3.261,
-    "exp_total": 6.575,
+    "home_win_prob": 0.4609,
+    "away_win_prob": 0.5391,
+    "home_ml_fair": 117,
+    "away_ml_fair": -117,
+    "home_decimal_fair": 2.17,
+    "away_decimal_fair": 1.855,
+    "exp_goals_home": 3.069,
+    "exp_goals_away": 3.29,
+    "exp_total": 6.571,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5239,
+    "fair_line_p_over": 0.5232,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6226
+      "p_over": 0.6219
      },
      {
       "line": 6.5,
-      "p_over": 0.5239
+      "p_over": 0.5232
      }
     ]
    },
@@ -395,30 +395,30 @@
    },
    "away": {
     "abbrev": "PHI",
-    "elo": 1478.7,
-    "rest_days": 9,
+    "elo": 1477.8,
+    "rest_days": 8,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5048,
-    "away_win_prob": 0.4952,
+    "home_win_prob": 0.5061,
+    "away_win_prob": 0.4939,
     "home_ml_fair": -102,
     "away_ml_fair": 102,
-    "home_decimal_fair": 1.981,
-    "away_decimal_fair": 2.019,
-    "exp_goals_home": 3.089,
-    "exp_goals_away": 2.942,
-    "exp_total": 6.25,
+    "home_decimal_fair": 1.976,
+    "away_decimal_fair": 2.025,
+    "exp_goals_home": 3.091,
+    "exp_goals_away": 2.945,
+    "exp_total": 6.255,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4679,
+    "fair_line_p_over": 0.4688,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5677
+      "p_over": 0.5686
      },
      {
       "line": 6.5,
-      "p_over": 0.4679
+      "p_over": 0.4688
      }
     ]
    },
@@ -437,30 +437,30 @@
    },
    "away": {
     "abbrev": "TOR",
-    "elo": 1449.0,
-    "rest_days": 10,
+    "elo": 1444.1,
+    "rest_days": 8,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.5378,
-    "away_win_prob": 0.4622,
-    "home_ml_fair": -116,
-    "away_ml_fair": 116,
-    "home_decimal_fair": 1.859,
-    "away_decimal_fair": 2.164,
-    "exp_goals_home": 3.52,
-    "exp_goals_away": 3.073,
-    "exp_total": 6.798,
+    "home_win_prob": 0.5448,
+    "away_win_prob": 0.4552,
+    "home_ml_fair": -120,
+    "away_ml_fair": 120,
+    "home_decimal_fair": 1.835,
+    "away_decimal_fair": 2.197,
+    "exp_goals_home": 3.515,
+    "exp_goals_away": 3.027,
+    "exp_total": 6.748,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5608,
+    "fair_line_p_over": 0.5525,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6582
+      "p_over": 0.6506
      },
      {
       "line": 6.5,
-      "p_over": 0.5608
+      "p_over": 0.5525
      }
     ]
    },
