@@ -1,18 +1,18 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-22T17:53:59Z",
+ "generated_at": "2026-12-23T17:47:29Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "holdout_season": 20252026,
  "recent": {
   "games": 200,
-  "since": "2026-11-19",
-  "through": "2026-12-21",
-  "log_loss": 0.66445,
-  "baseline_log_loss": 0.6931,
-  "accuracy": 0.575,
-  "correct": 115,
-  "over_under_hit_rate": 0.515,
-  "total_mae": 1.8814
+  "since": "2026-11-21",
+  "through": "2026-12-22",
+  "log_loss": 0.67393,
+  "baseline_log_loss": 0.69315,
+  "accuracy": 0.545,
+  "correct": 109,
+  "over_under_hit_rate": 0.51,
+  "total_mae": 1.8917
  },
  "windows": [
   {
@@ -267,10 +267,10 @@
   },
   {
    "season": 20262027,
-   "games": 542,
-   "log_loss": 0.66526,
-   "baseline_log_loss": 0.69247,
-   "accuracy": 0.5756
+   "games": 553,
+   "log_loss": 0.66717,
+   "baseline_log_loss": 0.69243,
+   "accuracy": 0.5696
   }
  ]
 }
