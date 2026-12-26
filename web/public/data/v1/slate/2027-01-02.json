@@ -1,0 +1,596 @@
+{
+ "schema": "1.0.0",
+ "generated_at": "2026-12-26T16:48:08Z",
+ "model_version": "elo-1.0+cmp-1.0/ec1c67c",
+ "date": "2027-01-02",
+ "games": [
+  {
+   "game_id": 2026020656,
+   "start_utc": "2027-01-02T18:00:00Z",
+   "state": "FUT",
+   "venue": "Amerant Bank Arena",
+   "home": {
+    "abbrev": "FLA",
+    "elo": 1519.0,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "MTL",
+    "elo": 1528.9,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5217,
+    "away_win_prob": 0.4783,
+    "home_ml_fair": -109,
+    "away_ml_fair": 109,
+    "home_decimal_fair": 1.917,
+    "away_decimal_fair": 2.091,
+    "exp_goals_home": 3.12,
+    "exp_goals_away": 2.792,
+    "exp_total": 6.132,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5472,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5472
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.447
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020655,
+   "start_utc": "2027-01-02T20:30:00Z",
+   "state": "FUT",
+   "venue": "Little Caesars Arena",
+   "home": {
+    "abbrev": "DET",
+    "elo": 1472.8,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "EDM",
+    "elo": 1544.0,
+    "rest_days": 13,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4338,
+    "away_win_prob": 0.5662,
+    "home_ml_fair": 130,
+    "away_ml_fair": -130,
+    "home_decimal_fair": 2.305,
+    "away_decimal_fair": 1.766,
+    "exp_goals_home": 2.853,
+    "exp_goals_away": 2.973,
+    "exp_total": 6.048,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5319,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5319
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4324
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020657,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "Benchmark International Arena",
+   "home": {
+    "abbrev": "TBL",
+    "elo": 1518.5,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "BUF",
+    "elo": 1527.0,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5237,
+    "away_win_prob": 0.4763,
+    "home_ml_fair": -110,
+    "away_ml_fair": 110,
+    "home_decimal_fair": 1.909,
+    "away_decimal_fair": 2.1,
+    "exp_goals_home": 3.0,
+    "exp_goals_away": 2.889,
+    "exp_total": 6.111,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5432,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5432
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4435
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020658,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "Capital One Arena",
+   "home": {
+    "abbrev": "WSH",
+    "elo": 1514.3,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "OTT",
+    "elo": 1525.4,
+    "rest_days": 13,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5201,
+    "away_win_prob": 0.4799,
+    "home_ml_fair": -108,
+    "away_ml_fair": 108,
+    "home_decimal_fair": 1.923,
+    "away_decimal_fair": 2.084,
+    "exp_goals_home": 3.219,
+    "exp_goals_away": 3.015,
+    "exp_total": 6.448,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5023,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.6017
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5023
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020659,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "Lenovo Center",
+   "home": {
+    "abbrev": "CAR",
+    "elo": 1608.7,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NSH",
+    "elo": 1492.3,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.693,
+    "away_win_prob": 0.307,
+    "home_ml_fair": -226,
+    "away_ml_fair": 226,
+    "home_decimal_fair": 1.443,
+    "away_decimal_fair": 3.257,
+    "exp_goals_home": 3.432,
+    "exp_goals_away": 2.51,
+    "exp_total": 6.151,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4484,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5524
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4484
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020660,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "Nationwide Arena",
+   "home": {
+    "abbrev": "CBJ",
+    "elo": 1471.3,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "BOS",
+    "elo": 1490.3,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5086,
+    "away_win_prob": 0.4914,
+    "home_ml_fair": -103,
+    "away_ml_fair": 103,
+    "home_decimal_fair": 1.966,
+    "away_decimal_fair": 2.035,
+    "exp_goals_home": 2.958,
+    "exp_goals_away": 2.922,
+    "exp_total": 6.102,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5416,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5416
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.442
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020661,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "Grand Casino Arena",
+   "home": {
+    "abbrev": "MIN",
+    "elo": 1551.8,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "STL",
+    "elo": 1519.9,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5812,
+    "away_win_prob": 0.4188,
+    "home_ml_fair": -139,
+    "away_ml_fair": 139,
+    "home_decimal_fair": 1.721,
+    "away_decimal_fair": 2.388,
+    "exp_goals_home": 3.187,
+    "exp_goals_away": 2.805,
+    "exp_total": 6.21,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4606,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5611
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4606
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020662,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "Canada Life Centre",
+   "home": {
+    "abbrev": "WPG",
+    "elo": 1487.5,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "CGY",
+    "elo": 1422.2,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.6272,
+    "away_win_prob": 0.3728,
+    "home_ml_fair": -168,
+    "away_ml_fair": 168,
+    "home_decimal_fair": 1.594,
+    "away_decimal_fair": 2.682,
+    "exp_goals_home": 3.222,
+    "exp_goals_away": 2.56,
+    "exp_total": 6.0,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.5243,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5243
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4227
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020663,
+   "start_utc": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "venue": "SAP Center at San Jose",
+   "home": {
+    "abbrev": "SJS",
+    "elo": 1429.1,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "TOR",
+    "elo": 1439.8,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5205,
+    "away_win_prob": 0.4795,
+    "home_ml_fair": -109,
+    "away_ml_fair": 109,
+    "home_decimal_fair": 1.921,
+    "away_decimal_fair": 2.085,
+    "exp_goals_home": 3.215,
+    "exp_goals_away": 3.007,
+    "exp_total": 6.436,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5003,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5998
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5003
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020664,
+   "start_utc": "2027-01-03T01:00:00Z",
+   "state": "FUT",
+   "venue": "American Airlines Center",
+   "home": {
+    "abbrev": "DAL",
+    "elo": 1527.3,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "CHI",
+    "elo": 1404.0,
+    "rest_days": 13,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.7014,
+    "away_win_prob": 0.2986,
+    "home_ml_fair": -235,
+    "away_ml_fair": 235,
+    "home_decimal_fair": 1.426,
+    "away_decimal_fair": 3.348,
+    "exp_goals_home": 3.383,
+    "exp_goals_away": 2.414,
+    "exp_total": 6.008,
+    "fair_total_line": 5.5,
+    "fair_line_p_over": 0.527,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.527
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4226
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020665,
+   "start_utc": "2027-01-03T02:00:00Z",
+   "state": "FUT",
+   "venue": "Crypto.com Arena",
+   "home": {
+    "abbrev": "LAK",
+    "elo": 1471.9,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NJD",
+    "elo": 1538.7,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4401,
+    "away_win_prob": 0.5599,
+    "home_ml_fair": 127,
+    "away_ml_fair": -127,
+    "home_decimal_fair": 2.272,
+    "away_decimal_fair": 1.786,
+    "exp_goals_home": 2.987,
+    "exp_goals_away": 3.194,
+    "exp_total": 6.396,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4934,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.593
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4934
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020666,
+   "start_utc": "2027-01-03T03:00:00Z",
+   "state": "FUT",
+   "venue": "Delta Center",
+   "home": {
+    "abbrev": "UTA",
+    "elo": 1489.6,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "VAN",
+    "elo": 1346.7,
+    "rest_days": 12,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.7245,
+    "away_win_prob": 0.2755,
+    "home_ml_fair": -263,
+    "away_ml_fair": 263,
+    "home_decimal_fair": 1.38,
+    "away_decimal_fair": 3.63,
+    "exp_goals_home": 3.762,
+    "exp_goals_away": 2.71,
+    "exp_total": 6.668,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.5373,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.6397
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.5373
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020667,
+   "start_utc": "2027-01-03T03:00:00Z",
+   "state": "FUT",
+   "venue": "T-Mobile Arena",
+   "home": {
+    "abbrev": "VGK",
+    "elo": 1530.1,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "COL",
+    "elo": 1587.5,
+    "rest_days": 13,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.4534,
+    "away_win_prob": 0.5466,
+    "home_ml_fair": 121,
+    "away_ml_fair": -121,
+    "home_decimal_fair": 2.206,
+    "away_decimal_fair": 1.829,
+    "exp_goals_home": 2.966,
+    "exp_goals_away": 3.068,
+    "exp_total": 6.254,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4687,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5684
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4687
+     }
+    ]
+   },
+   "result": null
+  },
+  {
+   "game_id": 2026020668,
+   "start_utc": "2027-01-03T03:00:00Z",
+   "state": "FUT",
+   "venue": "Climate Pledge Arena",
+   "home": {
+    "abbrev": "SEA",
+    "elo": 1450.4,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "away": {
+    "abbrev": "NYI",
+    "elo": 1467.5,
+    "rest_days": 11,
+    "b2b": false
+   },
+   "prediction": {
+    "home_win_prob": 0.5112,
+    "away_win_prob": 0.4888,
+    "home_ml_fair": -105,
+    "away_ml_fair": 105,
+    "home_decimal_fair": 1.956,
+    "away_decimal_fair": 2.046,
+    "exp_goals_home": 3.052,
+    "exp_goals_away": 2.912,
+    "exp_total": 6.185,
+    "fair_total_line": 6.5,
+    "fair_line_p_over": 0.4566,
+    "totals": [
+     {
+      "line": 5.5,
+      "p_over": 0.5564
+     },
+     {
+      "line": 6.5,
+      "p_over": 0.4566
+     }
+    ]
+   },
+   "result": null
+  }
+ ]
+}
