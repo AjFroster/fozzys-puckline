@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-27T17:18:08Z",
+ "generated_at": "2026-12-28T21:25:07Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2027-01-01",
  "games": [
@@ -28,7 +28,7 @@
     "away_ml_fair": -102,
     "home_decimal_fair": 2.017,
     "away_decimal_fair": 1.983,
-    "exp_goals_home": 3.04,
+    "exp_goals_home": 3.041,
     "exp_goals_away": 2.896,
     "exp_total": 6.158,
     "fair_total_line": 6.5,
@@ -53,36 +53,36 @@
    "venue": "United Center",
    "home": {
     "abbrev": "CHI",
-    "elo": 1404.0,
-    "rest_days": 12,
+    "elo": 1409.1,
+    "rest_days": 5,
     "b2b": false
    },
    "away": {
     "abbrev": "BOS",
-    "elo": 1495.0,
-    "rest_days": 6,
+    "elo": 1501.8,
+    "rest_days": 5,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4061,
-    "away_win_prob": 0.5939,
-    "home_ml_fair": 146,
-    "away_ml_fair": -146,
-    "home_decimal_fair": 2.463,
-    "away_decimal_fair": 1.684,
-    "exp_goals_home": 2.822,
-    "exp_goals_away": 3.205,
-    "exp_total": 6.244,
+    "home_win_prob": 0.4039,
+    "away_win_prob": 0.5961,
+    "home_ml_fair": 148,
+    "away_ml_fair": -148,
+    "home_decimal_fair": 2.476,
+    "away_decimal_fair": 1.677,
+    "exp_goals_home": 2.802,
+    "exp_goals_away": 3.183,
+    "exp_total": 6.203,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4666,
+    "fair_line_p_over": 0.4594,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5671
+      "p_over": 0.5599
      },
      {
       "line": 6.5,
-      "p_over": 0.4666
+      "p_over": 0.4594
      }
     ]
    },
@@ -95,36 +95,36 @@
    "venue": "Honda Center",
    "home": {
     "abbrev": "ANA",
-    "elo": 1455.3,
-    "rest_days": 10,
+    "elo": 1459.1,
+    "rest_days": 5,
     "b2b": false
    },
    "away": {
     "abbrev": "NJD",
-    "elo": 1532.6,
-    "rest_days": 6,
+    "elo": 1525.8,
+    "rest_days": 5,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4254,
-    "away_win_prob": 0.5746,
-    "home_ml_fair": 135,
-    "away_ml_fair": -135,
-    "home_decimal_fair": 2.351,
-    "away_decimal_fair": 1.74,
-    "exp_goals_home": 3.275,
-    "exp_goals_away": 3.402,
-    "exp_total": 6.883,
+    "home_win_prob": 0.4403,
+    "away_win_prob": 0.5597,
+    "home_ml_fair": 127,
+    "away_ml_fair": -127,
+    "home_decimal_fair": 2.271,
+    "away_decimal_fair": 1.787,
+    "exp_goals_home": 3.304,
+    "exp_goals_away": 3.357,
+    "exp_total": 6.867,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5749,
+    "fair_line_p_over": 0.5724,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6707
+      "p_over": 0.6683
      },
      {
       "line": 6.5,
-      "p_over": 0.5749
+      "p_over": 0.5724
      }
     ]
    },
@@ -143,30 +143,30 @@
    },
    "away": {
     "abbrev": "PHI",
-    "elo": 1477.8,
-    "rest_days": 11,
+    "elo": 1472.7,
+    "rest_days": 5,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4681,
-    "away_win_prob": 0.5319,
-    "home_ml_fair": 114,
-    "away_ml_fair": -114,
-    "home_decimal_fair": 2.137,
-    "away_decimal_fair": 1.88,
-    "exp_goals_home": 2.95,
-    "exp_goals_away": 3.026,
-    "exp_total": 6.196,
+    "home_win_prob": 0.4754,
+    "away_win_prob": 0.5246,
+    "home_ml_fair": 110,
+    "away_ml_fair": -110,
+    "home_decimal_fair": 2.103,
+    "away_decimal_fair": 1.906,
+    "exp_goals_home": 2.952,
+    "exp_goals_away": 2.997,
+    "exp_total": 6.171,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4586,
+    "fair_line_p_over": 0.4541,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5583
+      "p_over": 0.5538
      },
      {
       "line": 6.5,
-      "p_over": 0.4586
+      "p_over": 0.4541
      }
     ]
    },
@@ -197,18 +197,18 @@
     "home_decimal_fair": 2.397,
     "away_decimal_fair": 1.716,
     "exp_goals_home": 2.949,
-    "exp_goals_away": 3.249,
-    "exp_total": 6.412,
+    "exp_goals_away": 3.25,
+    "exp_total": 6.413,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.496,
+    "fair_line_p_over": 0.4962,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5958
+      "p_over": 0.596
      },
      {
       "line": 6.5,
-      "p_over": 0.496
+      "p_over": 0.4962
      }
     ]
    },
