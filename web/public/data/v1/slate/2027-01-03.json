@@ -1,6 +1,6 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-28T21:25:07Z",
+ "generated_at": "2026-12-29T18:40:21Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2027-01-03",
  "games": [
@@ -17,30 +17,30 @@
    },
    "away": {
     "abbrev": "EDM",
-    "elo": 1544.3,
-    "rest_days": 7,
+    "elo": 1540.2,
+    "rest_days": 6,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.4226,
-    "away_win_prob": 0.5774,
-    "home_ml_fair": 137,
-    "away_ml_fair": -137,
-    "home_decimal_fair": 2.366,
-    "away_decimal_fair": 1.732,
-    "exp_goals_home": 2.958,
-    "exp_goals_away": 3.266,
-    "exp_total": 6.438,
+    "home_win_prob": 0.4284,
+    "away_win_prob": 0.5716,
+    "home_ml_fair": 133,
+    "away_ml_fair": -133,
+    "home_decimal_fair": 2.334,
+    "away_decimal_fair": 1.749,
+    "exp_goals_home": 2.977,
+    "exp_goals_away": 3.246,
+    "exp_total": 6.437,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5004,
+    "fair_line_p_over": 0.5003,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6001
+      "p_over": 0.5999
      },
      {
       "line": 6.5,
-      "p_over": 0.5004
+      "p_over": 0.5003
      }
     ]
    },
@@ -185,30 +185,30 @@
    },
    "away": {
     "abbrev": "VAN",
-    "elo": 1344.8,
-    "rest_days": 8,
+    "elo": 1342.9,
+    "rest_days": 6,
     "b2b": false
    },
    "prediction": {
-    "home_win_prob": 0.6796,
-    "away_win_prob": 0.3204,
-    "home_ml_fair": -212,
-    "away_ml_fair": 212,
-    "home_decimal_fair": 1.472,
-    "away_decimal_fair": 3.121,
-    "exp_goals_home": 3.71,
-    "exp_goals_away": 2.78,
-    "exp_total": 6.689,
+    "home_win_prob": 0.6819,
+    "away_win_prob": 0.3181,
+    "home_ml_fair": -214,
+    "away_ml_fair": 214,
+    "home_decimal_fair": 1.467,
+    "away_decimal_fair": 3.143,
+    "exp_goals_home": 3.696,
+    "exp_goals_away": 2.772,
+    "exp_total": 6.667,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5413,
+    "fair_line_p_over": 0.5377,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6425
+      "p_over": 0.6391
      },
      {
       "line": 6.5,
-      "p_over": 0.5413
+      "p_over": 0.5377
      }
     ]
    },
