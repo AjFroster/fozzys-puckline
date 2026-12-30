@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-29T18:40:21Z",
+ "generated_at": "2026-12-30T18:20:08Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-29",
  "games": [
   {
    "game_id": 2026020626,
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Centre Bell",
    "home": {
     "abbrev": "MTL",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 4,
+    "last_period": "REG",
+    "total_goals": 7,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020627,
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Canadian Tire Centre",
    "home": {
     "abbrev": "OTT",
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 5,
+    "away_score": 2,
+    "last_period": "REG",
+    "total_goals": 7,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020628,
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Benchmark International Arena",
    "home": {
     "abbrev": "TBL",
@@ -128,12 +140,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 5,
+    "last_period": "SO",
+    "total_goals": 9,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020629,
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Madison Square Garden",
    "home": {
     "abbrev": "NYR",
@@ -170,12 +188,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 5,
+    "away_score": 4,
+    "last_period": "REG",
+    "total_goals": 9,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020630,
    "start_utc": "2026-12-30T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "PPG Paints Arena",
    "home": {
     "abbrev": "PIT",
@@ -198,26 +222,32 @@
     "away_decimal_fair": 1.557,
     "exp_goals_home": 2.709,
     "exp_goals_away": 3.56,
-    "exp_total": 6.474,
+    "exp_total": 6.473,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5051,
+    "fair_line_p_over": 0.5049,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6075
+      "p_over": 0.6073
      },
      {
       "line": 6.5,
-      "p_over": 0.5051
+      "p_over": 0.5049
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 7,
+    "last_period": "REG",
+    "total_goals": 11,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020631,
    "start_utc": "2026-12-30T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "United Center",
    "home": {
     "abbrev": "CHI",
@@ -240,26 +270,32 @@
     "away_decimal_fair": 1.672,
     "exp_goals_home": 2.686,
     "exp_goals_away": 3.231,
-    "exp_total": 6.134,
+    "exp_total": 6.133,
     "fair_total_line": 5.5,
-    "fair_line_p_over": 0.5481,
+    "fair_line_p_over": 0.5479,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5481
+      "p_over": 0.5479
      },
      {
       "line": 6.5,
-      "p_over": 0.4469
+      "p_over": 0.4467
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 5,
+    "last_period": "REG",
+    "total_goals": 7,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020632,
    "start_utc": "2026-12-30T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Scotiabank Saddledome",
    "home": {
     "abbrev": "CGY",
@@ -296,12 +332,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 5,
+    "away_score": 1,
+    "last_period": "REG",
+    "total_goals": 6,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020633,
    "start_utc": "2026-12-30T02:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Ball Arena",
    "home": {
     "abbrev": "COL",
@@ -324,26 +366,32 @@
     "away_decimal_fair": 2.72,
     "exp_goals_home": 3.37,
     "exp_goals_away": 2.708,
-    "exp_total": 6.291,
+    "exp_total": 6.29,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4741,
+    "fair_line_p_over": 0.4739,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5759
+      "p_over": 0.5757
      },
      {
       "line": 6.5,
-      "p_over": 0.4741
+      "p_over": 0.4739
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 5,
+    "away_score": 3,
+    "last_period": "REG",
+    "total_goals": 8,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020634,
    "start_utc": "2026-12-30T02:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Delta Center",
    "home": {
     "abbrev": "UTA",
@@ -365,27 +413,33 @@
     "home_decimal_fair": 2.106,
     "away_decimal_fair": 1.904,
     "exp_goals_home": 3.076,
-    "exp_goals_away": 3.207,
-    "exp_total": 6.497,
+    "exp_goals_away": 3.206,
+    "exp_total": 6.495,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5108,
+    "fair_line_p_over": 0.5105,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6099
+      "p_over": 0.6096
      },
      {
       "line": 6.5,
-      "p_over": 0.5108
+      "p_over": 0.5105
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 5,
+    "away_score": 2,
+    "last_period": "REG",
+    "total_goals": 7,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020635,
    "start_utc": "2026-12-30T02:40:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Climate Pledge Arena",
    "home": {
     "abbrev": "SEA",
@@ -407,27 +461,33 @@
     "home_decimal_fair": 1.985,
     "away_decimal_fair": 2.016,
     "exp_goals_home": 3.076,
-    "exp_goals_away": 2.941,
-    "exp_total": 6.236,
+    "exp_goals_away": 2.94,
+    "exp_total": 6.235,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.4655,
+    "fair_line_p_over": 0.4654,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5654
+      "p_over": 0.5652
      },
      {
       "line": 6.5,
-      "p_over": 0.4655
+      "p_over": 0.4654
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 1,
+    "last_period": "REG",
+    "total_goals": 4,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020636,
    "start_utc": "2026-12-30T03:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Honda Center",
    "home": {
     "abbrev": "ANA",
@@ -448,23 +508,29 @@
     "away_ml_fair": 129,
     "home_decimal_fair": 1.775,
     "away_decimal_fair": 2.29,
-    "exp_goals_home": 3.545,
-    "exp_goals_away": 2.978,
-    "exp_total": 6.728,
+    "exp_goals_home": 3.544,
+    "exp_goals_away": 2.977,
+    "exp_total": 6.726,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.549,
+    "fair_line_p_over": 0.5486,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.6476
+      "p_over": 0.6473
      },
      {
       "line": 6.5,
-      "p_over": 0.549
+      "p_over": 0.5486
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 5,
+    "last_period": "REG",
+    "total_goals": 7,
+    "home_won": false
+   }
   }
  ]
 }
