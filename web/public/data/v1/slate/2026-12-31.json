@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-30T18:20:08Z",
+ "generated_at": "2026-12-31T18:32:46Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-31",
  "games": [
   {
    "game_id": 2026020642,
    "start_utc": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Canadian Tire Centre",
    "home": {
     "abbrev": "OTT",
@@ -28,7 +28,7 @@
     "away_ml_fair": 169,
     "home_decimal_fair": 1.593,
     "away_decimal_fair": 2.687,
-    "exp_goals_home": 3.5,
+    "exp_goals_home": 3.501,
     "exp_goals_away": 2.731,
     "exp_total": 6.439,
     "fair_total_line": 6.5,
@@ -49,7 +49,7 @@
   {
    "game_id": 2026020643,
    "start_utc": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Little Caesars Arena",
    "home": {
     "abbrev": "DET",
@@ -91,7 +91,7 @@
   {
    "game_id": 2026020644,
    "start_utc": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Benchmark International Arena",
    "home": {
     "abbrev": "TBL",
@@ -133,7 +133,7 @@
   {
    "game_id": 2026020645,
    "start_utc": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "venue": "Nationwide Arena",
    "home": {
     "abbrev": "CBJ",
@@ -143,30 +143,30 @@
    },
    "away": {
     "abbrev": "WSH",
-    "elo": 1521.8,
-    "rest_days": 3,
-    "b2b": false
+    "elo": 1525.8,
+    "rest_days": 1,
+    "b2b": true
    },
    "prediction": {
-    "home_win_prob": 0.4633,
-    "away_win_prob": 0.5367,
-    "home_ml_fair": 116,
-    "away_ml_fair": -116,
-    "home_decimal_fair": 2.159,
-    "away_decimal_fair": 1.863,
-    "exp_goals_home": 3.024,
-    "exp_goals_away": 3.199,
-    "exp_total": 6.438,
+    "home_win_prob": 0.4935,
+    "away_win_prob": 0.5065,
+    "home_ml_fair": 103,
+    "away_ml_fair": -103,
+    "home_decimal_fair": 2.026,
+    "away_decimal_fair": 1.974,
+    "exp_goals_home": 3.007,
+    "exp_goals_away": 3.208,
+    "exp_total": 6.43,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5005,
+    "fair_line_p_over": 0.4991,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.5999
+      "p_over": 0.5986
      },
      {
       "line": 6.5,
-      "p_over": 0.5005
+      "p_over": 0.4991
      }
     ]
    },
@@ -238,19 +238,19 @@
     "away_ml_fair": -175,
     "home_decimal_fair": 2.754,
     "away_decimal_fair": 1.57,
-    "exp_goals_home": 2.921,
+    "exp_goals_home": 2.922,
     "exp_goals_away": 3.339,
-    "exp_total": 6.472,
+    "exp_total": 6.473,
     "fair_total_line": 6.5,
-    "fair_line_p_over": 0.5061,
+    "fair_line_p_over": 0.5062,
     "totals": [
      {
       "line": 5.5,
-      "p_over": 0.606
+      "p_over": 0.6061
      },
      {
       "line": 6.5,
-      "p_over": 0.5061
+      "p_over": 0.5062
      }
     ]
    },
@@ -322,8 +322,8 @@
     "away_ml_fair": 139,
     "home_decimal_fair": 1.718,
     "away_decimal_fair": 2.393,
-    "exp_goals_home": 3.038,
-    "exp_goals_away": 2.742,
+    "exp_goals_home": 3.039,
+    "exp_goals_away": 2.743,
     "exp_total": 6.004,
     "fair_total_line": 5.5,
     "fair_line_p_over": 0.5241,

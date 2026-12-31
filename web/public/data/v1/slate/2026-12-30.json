@@ -1,13 +1,13 @@
 {
  "schema": "1.0.0",
- "generated_at": "2026-12-30T18:20:08Z",
+ "generated_at": "2026-12-31T18:32:46Z",
  "model_version": "elo-1.0+cmp-1.0/ec1c67c",
  "date": "2026-12-30",
  "games": [
   {
    "game_id": 2026020637,
    "start_utc": "2026-12-30T21:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "UBS Arena",
    "home": {
     "abbrev": "NYI",
@@ -44,12 +44,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 2,
+    "away_score": 4,
+    "last_period": "REG",
+    "total_goals": 6,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020638,
    "start_utc": "2026-12-31T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Amerant Bank Arena",
    "home": {
     "abbrev": "FLA",
@@ -86,12 +92,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 4,
+    "away_score": 3,
+    "last_period": "SO",
+    "total_goals": 7,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020639,
    "start_utc": "2026-12-31T00:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "TD Garden",
    "home": {
     "abbrev": "BOS",
@@ -128,12 +140,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 1,
+    "away_score": 4,
+    "last_period": "REG",
+    "total_goals": 5,
+    "home_won": false
+   }
   },
   {
    "game_id": 2026020640,
    "start_utc": "2026-12-31T02:30:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Rogers Arena",
    "home": {
     "abbrev": "VAN",
@@ -155,7 +173,7 @@
     "home_decimal_fair": 2.427,
     "away_decimal_fair": 1.701,
     "exp_goals_home": 2.984,
-    "exp_goals_away": 3.392,
+    "exp_goals_away": 3.393,
     "exp_total": 6.587,
     "fair_total_line": 6.5,
     "fair_line_p_over": 0.5256,
@@ -170,12 +188,18 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 1,
+    "last_period": "REG",
+    "total_goals": 4,
+    "home_won": true
+   }
   },
   {
    "game_id": 2026020641,
    "start_utc": "2026-12-31T03:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "venue": "Crypto.com Arena",
    "home": {
     "abbrev": "LAK",
@@ -197,7 +221,7 @@
     "home_decimal_fair": 1.617,
     "away_decimal_fair": 2.62,
     "exp_goals_home": 3.258,
-    "exp_goals_away": 2.745,
+    "exp_goals_away": 2.746,
     "exp_total": 6.219,
     "fair_total_line": 6.5,
     "fair_line_p_over": 0.4619,
@@ -212,7 +236,13 @@
      }
     ]
    },
-   "result": null
+   "result": {
+    "home_score": 3,
+    "away_score": 2,
+    "last_period": "REG",
+    "total_goals": 5,
+    "home_won": true
+   }
   }
  ]
 }
